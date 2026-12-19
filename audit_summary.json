@@ -1,0 +1,4119 @@
+{
+  "generated_at": "2026-12-19T14:02:01",
+  "paths": {
+    "project_root": "E:\\RUMI research\\neynameh-masnavi-analysis-main",
+    "masnavi": "E:\\RUMI research\\masnavi",
+    "json": "E:\\RUMI research\\neynameh-masnavi-analysis-main\\results\\neynameh_vs_masnavi_similarity.json"
+  },
+  "parameters": {
+    "ngram_n": 7,
+    "max_df": 100,
+    "min_shared_ngrams": 2,
+    "length_gate": 0.85,
+    "cross_threshold": 0.9,
+    "internal_threshold": 0.9,
+    "internal_wide_threshold": 0.85
+  },
+  "inventory": {
+    "per_daftar": [
+      {
+        "daftar": "daftar1",
+        "files": 182,
+        "lines": 4906,
+        "couplets": 4535,
+        "size_bytes": 466447
+      },
+      {
+        "daftar": "daftar2",
+        "files": 121,
+        "lines": 4393,
+        "couplets": 4152,
+        "size_bytes": 416385
+      },
+      {
+        "daftar": "daftar3",
+        "files": 235,
+        "lines": 5715,
+        "couplets": 5246,
+        "size_bytes": 544893
+      },
+      {
+        "daftar": "daftar4",
+        "files": 155,
+        "lines": 4353,
+        "couplets": 4044,
+        "size_bytes": 430251
+      },
+      {
+        "daftar": "daftar5",
+        "files": 187,
+        "lines": 4926,
+        "couplets": 4549,
+        "size_bytes": 510008
+      },
+      {
+        "daftar": "daftar6",
+        "files": 145,
+        "lines": 5659,
+        "couplets": 5353,
+        "size_bytes": 561083
+      }
+    ],
+    "daftar_files": 1025,
+    "neynameh_files": 1,
+    "loaded_text_files": 1026,
+    "daftar_lines": 29952,
+    "daftar_couplets": 27879,
+    "neynameh_lines": 19,
+    "neynameh_couplets": 18,
+    "total_couplets_loaded": 27897,
+    "distinct_normalized_couplet_texts": 27835,
+    "bom_files": 0,
+    "star_marked_couplets": 2007
+  },
+  "verification": {
+    "description": "neynameh.txt lines 2-19 vs daftar1/1.txt lines 2-19",
+    "couplets_compared": 18,
+    "raw_exact_matches": 18,
+    "normalized_exact_matches": 18,
+    "exact_match": true,
+    "normalized_match": true
+  },
+  "exact_duplicate_texts": [
+    {
+      "normalized_text": "دمدمه این نای از دمهای اوست های و هوی روح از هیهای اوست",
+      "occurrences": 3,
+      "files": [
+        "daftar1/1.txt",
+        "daftar6/68.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:18",
+        "daftar6/68.txt:32",
+        "neynameh.txt:18"
+      ]
+    },
+    {
+      "normalized_text": "دو دهان داریم گویا همچو نی یک دهان پنهانست در لبهای وی",
+      "occurrences": 3,
+      "files": [
+        "daftar1/1.txt",
+        "daftar6/68.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:15",
+        "daftar6/68.txt:29",
+        "neynameh.txt:15"
+      ]
+    },
+    {
+      "normalized_text": "اتش است این بانگ نای و، نیست، باد هر که این اتش ندارد، نیست باد",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:10",
+        "neynameh.txt:10"
+      ]
+    },
+    {
+      "normalized_text": "اتش عشق است کاندر نی فتاد جوشش عشق است کاندر می فتاد",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:11",
+        "neynameh.txt:11"
+      ]
+    },
+    {
+      "normalized_text": "ان که روزی نیستش بخت و نجات ننگرد عقلش، مگر در نادرات",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:10",
+        "daftar4/155.txt:10"
+      ]
+    },
+    {
+      "normalized_text": "این جهان پر افتاب و نور ماه تو بهشته، سر فرو برده به چاه",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:19",
+        "daftar4/155.txt:19"
+      ]
+    },
+    {
+      "normalized_text": "این دو را گیرد که تاریکی دهد در دلش ادبار جز این کی نهد ؟",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:14",
+        "daftar4/155.txt:14"
+      ]
+    },
+    {
+      "normalized_text": "باده در جوشش گدای جوش ماست چرخ در گردش اسیر هوش ماست",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "daftar1/94.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:25",
+        "daftar1/94.txt:53"
+      ]
+    },
+    {
+      "normalized_text": "بس کسا که نان خورد، دلشاد او مرگ او گردد، بگیرد در گلو",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:15",
+        "daftar4/155.txt:15"
+      ]
+    },
+    {
+      "normalized_text": "بشنو از نی، چون حکایت میکند واز جدایی ها شکایت میکند",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:2",
+        "neynameh.txt:2"
+      ]
+    },
+    {
+      "normalized_text": "بلعم باعور و ابلیس لعین سود نامدشان عبادتها و دین",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:12",
+        "daftar4/155.txt:12"
+      ]
+    },
+    {
+      "normalized_text": "بهر ان کردی سبب این کار را تا ندارم خوار من یک خار را",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:33",
+        "daftar4/155.txt:33"
+      ]
+    },
+    {
+      "normalized_text": "تن ز جان و، جان ز تن مستور نیست لیک کس را دید جان دستور نیست",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:9",
+        "neynameh.txt:9"
+      ]
+    },
+    {
+      "normalized_text": "تو بدان نادر کجا افتاده ای ؟ گر نه محرومی و ابله زاده ای",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:18",
+        "daftar4/155.txt:18"
+      ]
+    },
+    {
+      "normalized_text": "تو مبین که بر درختی یا به چاه تو مرا بین که منم مفتاح راه",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:36",
+        "daftar4/155.txt:36"
+      ]
+    },
+    {
+      "normalized_text": "جان جمله معجزات این است خود که ببخشد مرده را جان ابد",
+      "occurrences": 2,
+      "files": [
+        "daftar3/119.txt",
+        "daftar6/35.txt"
+      ],
+      "locations": [
+        "daftar3/119.txt:20",
+        "daftar6/35.txt:32"
+      ]
+    },
+    {
+      "normalized_text": "جاهل ار با تو نماید همدلی عاقبت زخمت زند از جاهلی",
+      "occurrences": 2,
+      "files": [
+        "daftar2/10.txt",
+        "daftar6/45.txt"
+      ],
+      "locations": [
+        "daftar2/10.txt:8",
+        "daftar6/45.txt:45"
+      ]
+    },
+    {
+      "normalized_text": "جست از بیم عسس، او شب به باغ یار خود را یافت با شمع و چراغ",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:30",
+        "daftar4/155.txt:30"
+      ]
+    },
+    {
+      "normalized_text": "جمله دانند این، اگر تو نگروی هر چه میکاریش، روزی بدروی",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:8",
+        "daftar4/155.txt:8"
+      ]
+    },
+    {
+      "normalized_text": "جمله عالم، شرق و غرب ان نور یافت تا تو در چاهی، نخواهد بر تو تافت",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:21",
+        "daftar4/155.txt:21"
+      ]
+    },
+    {
+      "normalized_text": "حرف درویشان بدزدد مرد دون تا بخواند بر سلیمی زان فسون",
+      "occurrences": 2,
+      "files": [
+        "daftar1/11.txt",
+        "daftar1/118.txt"
+      ],
+      "locations": [
+        "daftar1/11.txt:85",
+        "daftar1/118.txt:10"
+      ]
+    },
+    {
+      "normalized_text": "در شکست پای، بخشد حق، پری هم ز قعر چاه بگشاید دری",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:34",
+        "daftar4/155.txt:34"
+      ]
+    },
+    {
+      "normalized_text": "زین بیان بگذر، زمانی باز ران جانب احوال ان عاشق جوان",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:28",
+        "daftar4/155.txt:28"
+      ]
+    },
+    {
+      "normalized_text": "سایه حق بر سر بنده بود عاقبت جوینده یابنده بود",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:4",
+        "daftar4/155.txt:4"
+      ]
+    },
+    {
+      "normalized_text": "سر من از ناله من دور نیست لیک چشم و گوش را ان نور نیست",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:8",
+        "neynameh.txt:8"
+      ]
+    },
+    {
+      "normalized_text": "سنگ بر اهن زدی، اتش بجست این بباشد، ور نباشد نادر است",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:9",
+        "daftar4/155.txt:9"
+      ]
+    },
+    {
+      "normalized_text": "سینه خواهم شرحه شرحه از فراق تا بگویم شرح درد اشتیاق",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:4",
+        "neynameh.txt:4"
+      ]
+    },
+    {
+      "normalized_text": "صد هزاران انبیا و رهروان ناید اندر خاطر ان بد گمان",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:13",
+        "daftar4/155.txt:13"
+      ]
+    },
+    {
+      "normalized_text": "صد هزاران خلق نانها میخورند زور می یابند و جان می پرورند",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:17",
+        "daftar4/155.txt:17"
+      ]
+    },
+    {
+      "normalized_text": "عدل چه بود؟ اب ده اشجار را ظلم چه بود؟ اب دادن خار را",
+      "occurrences": 2,
+      "files": [
+        "daftar5/50.txt",
+        "daftar6/84.txt"
+      ],
+      "locations": [
+        "daftar5/50.txt:8",
+        "daftar6/84.txt:92"
+      ]
+    },
+    {
+      "normalized_text": "لیک داند، هر که او را منظر است کاین دهان این سری هم، زان سر است",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:17",
+        "neynameh.txt:17"
+      ]
+    },
+    {
+      "normalized_text": "محرم این هوش، جز بی هوش نیست مر زبان را مشتری، جز گوش نیست",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:19",
+        "neynameh.txt:19"
+      ]
+    },
+    {
+      "normalized_text": "من به هر جمعیتی نالان شدم جفت بد حالان و خوش حالان شدم",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:6",
+        "neynameh.txt:6"
+      ]
+    },
+    {
+      "normalized_text": "ناشناسا، تو سببها کرده ای از در دوزخ بهشتم برده ای",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:32",
+        "daftar4/155.txt:32"
+      ]
+    },
+    {
+      "normalized_text": "نی حدیث راه پر خون میکند قصه های عشق مجنون میکند",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:14",
+        "neynameh.txt:14"
+      ]
+    },
+    {
+      "normalized_text": "نی حریف هر که از یاری برید پرده هایش پرده های ما درید",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:12",
+        "neynameh.txt:12"
+      ]
+    },
+    {
+      "normalized_text": "هر چه ان بر تو کراهیت بود چون حقیقت بنگری رحمت بود",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:35",
+        "daftar4/155.txt:35"
+      ]
+    },
+    {
+      "normalized_text": "هر کسی از ظن خود، شد یار من از درون من نجست اسرار من",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:7",
+        "neynameh.txt:7"
+      ]
+    },
+    {
+      "normalized_text": "هر کسی کاو دور ماند از اصل خویش باز جوید روزگار وصل خویش",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:5",
+        "neynameh.txt:5"
+      ]
+    },
+    {
+      "normalized_text": "هر که استیزه کند بر رو فتد انچنان کو بر نخیزد تا ابد",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:26",
+        "daftar4/155.txt:26"
+      ]
+    },
+    {
+      "normalized_text": "همچنان نمرود ان الطاف را زیر پا بنهاد از جهل و عمی",
+      "occurrences": 2,
+      "files": [
+        "daftar6/140.txt",
+        "daftar6/141.txt"
+      ],
+      "locations": [
+        "daftar6/140.txt:19",
+        "daftar6/141.txt:18"
+      ]
+    },
+    {
+      "normalized_text": "همچو نی زهری و تریاقی که دید ؟ همچو نی دمساز و مشتاقی که دید ؟",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:13",
+        "neynameh.txt:13"
+      ]
+    },
+    {
+      "normalized_text": "هین بگو احوال ان خسته جگر کز بخاری دور ماندیم ای پسر",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:2",
+        "daftar4/155.txt:2"
+      ]
+    },
+    {
+      "normalized_text": "هین مکن استیزه، رو و کار کن با توکل کشت کن، بشنو سخن",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:25",
+        "daftar4/155.txt:25"
+      ]
+    },
+    {
+      "normalized_text": "هین مگو: کاینک فلانی کشت کرد در فلان سال و، ملخ کشتش بخورد",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:23",
+        "daftar4/155.txt:23"
+      ]
+    },
+    {
+      "normalized_text": "وانکه او نگذاشت کشت و کار را پر کند کوری تو انبار را",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:27",
+        "daftar4/155.txt:27"
+      ]
+    },
+    {
+      "normalized_text": "پس تو ای ادبار، رو نان هم مخور تا نیفتی همچو او در شور و شر",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:16",
+        "daftar4/155.txt:16"
+      ]
+    },
+    {
+      "normalized_text": "پس چرا کارم؟ که اینجا خوف هست من چرا افشانم این گندم ز دست ؟",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:24",
+        "daftar4/155.txt:24"
+      ]
+    },
+    {
+      "normalized_text": "چه رها کن، رو به ایوان و کروم کم ستیز اینجا بدان کاللج شوم",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:22",
+        "daftar4/155.txt:22"
+      ]
+    },
+    {
+      "normalized_text": "چون دری میکوفت او از سلوتی عاقبت دریافت روزی خلوتی",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:29",
+        "daftar4/155.txt:29"
+      ]
+    },
+    {
+      "normalized_text": "چون ز چاهی می کنی هر روز خاک عاقبت اندر رسی در اب پاک",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:7",
+        "daftar4/155.txt:7"
+      ]
+    },
+    {
+      "normalized_text": "چون نشینی بر سر کوی کسی عاقبت بینی تو هم روی کسی",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:6",
+        "daftar4/155.txt:6"
+      ]
+    },
+    {
+      "normalized_text": "کان جوان، در جست و جو بد هفت سال از خیال وصل گشته چون خیال",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:3",
+        "daftar4/155.txt:3"
+      ]
+    },
+    {
+      "normalized_text": "کان فلان کس، کشت کرد و بر نداشت و ان صدف برد و، صدف گوهر نداشت",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:11",
+        "daftar4/155.txt:11"
+      ]
+    },
+    {
+      "normalized_text": "کز نیستان تا مرا ببریده اند از نفیرم مرد و زن نالیده اند",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:3",
+        "neynameh.txt:3"
+      ]
+    },
+    {
+      "normalized_text": "که اگر حق است، پس کو روشنی ؟ سر برار از چاه و، بنگر ای دنی",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:20",
+        "daftar4/155.txt:20"
+      ]
+    },
+    {
+      "normalized_text": "گر تو خواهی باقی این گفت وگو ای اخی، در دفتر چارم بجو",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:37",
+        "daftar4/155.txt:37"
+      ]
+    },
+    {
+      "normalized_text": "گفت سازنده سبب را ان نفس: ای خدا، تو رحمتی کن بر عسس",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:31",
+        "daftar4/155.txt:31"
+      ]
+    },
+    {
+      "normalized_text": "گفت پیغمبر که: چون کوبی دری عاقبت ز ان در برون اید سری",
+      "occurrences": 2,
+      "files": [
+        "daftar3/235.txt",
+        "daftar4/155.txt"
+      ],
+      "locations": [
+        "daftar3/235.txt:5",
+        "daftar4/155.txt:5"
+      ]
+    },
+    {
+      "normalized_text": "یکدهان نالان شده سوی شما های و هویی در فکنده در سما",
+      "occurrences": 2,
+      "files": [
+        "daftar1/1.txt",
+        "neynameh.txt"
+      ],
+      "locations": [
+        "daftar1/1.txt:16",
+        "neynameh.txt:16"
+      ]
+    }
+  ],
+  "exact_duplicate_files": [
+    [
+      "daftar3/235.txt",
+      "daftar4/155.txt"
+    ]
+  ],
+  "near_duplicates_cross_file": [
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 2,
+      "b_file": "neynameh.txt",
+      "b_line": 2,
+      "similarity": 1.0,
+      "shared_ngrams": 41,
+      "token_jaccard": 1.0,
+      "a_text": "بشنو از نی، چون حكایت میكند\tواز جدائی ها شكایت میكند",
+      "b_text": "بشنو از نی، چون حكایت میكند\tواز جدائی ها شكایت میكند"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 3,
+      "b_file": "neynameh.txt",
+      "b_line": 3,
+      "similarity": 1.0,
+      "shared_ngrams": 49,
+      "token_jaccard": 1.0,
+      "a_text": "کز نیستان تا مرا ببریده اند\tاز نفیرم مرد و زن نالیده اند",
+      "b_text": "کز نیستان تا مرا ببریده اند\tاز نفیرم مرد و زن نالیده اند"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 4,
+      "b_file": "neynameh.txt",
+      "b_line": 4,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "سینه خواهم شرحه شرحه از فراق\tتا بگویم شرح درد اشتیاق",
+      "b_text": "سینه خواهم شرحه شرحه از فراق\tتا بگویم شرح درد اشتیاق"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 5,
+      "b_file": "neynameh.txt",
+      "b_line": 5,
+      "similarity": 1.0,
+      "shared_ngrams": 49,
+      "token_jaccard": 1.0,
+      "a_text": "هر كسی كاو دور ماند از اصل ِ خویش\tباز جوید روزگار وصل ِ خویش",
+      "b_text": "هر كسی كاو دور ماند از اصل ِ خویش\tباز جوید روزگار وصل ِ خویش"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 6,
+      "b_file": "neynameh.txt",
+      "b_line": 6,
+      "similarity": 1.0,
+      "shared_ngrams": 45,
+      "token_jaccard": 1.0,
+      "a_text": "من به هر جمعیتی نالان شدم\tجفت بَد حالان و خوش حالان شدم",
+      "b_text": "من به هر جمعیتی نالان شدم\tجفت بَد حالان و خوش حالان شدم"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 7,
+      "b_file": "neynameh.txt",
+      "b_line": 7,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "هر كسی از ظنّ خود، شد یار من\tاز درون من نَجَست اسرار من",
+      "b_text": "هر كسی از ظنّ خود، شد یار من\tاز درون من نَجَست اسرار من"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 8,
+      "b_file": "neynameh.txt",
+      "b_line": 8,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "سِرّ من از نالۀ من دور نیست\tلیك چشم و گوش را آن نور نیست",
+      "b_text": "سِرّ من از نالۀ من دور نیست\tلیك چشم و گوش را آن نور نیست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 9,
+      "b_file": "neynameh.txt",
+      "b_line": 9,
+      "similarity": 1.0,
+      "shared_ngrams": 51,
+      "token_jaccard": 1.0,
+      "a_text": "تن ز جان و، جان ز تن مستور نیست\tلیك كس را دیدِ جان دستور نیست",
+      "b_text": "تن ز جان و، جان ز تن مستور نیست\tلیك كس را دیدِ جان دستور نیست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 10,
+      "b_file": "neynameh.txt",
+      "b_line": 10,
+      "similarity": 1.0,
+      "shared_ngrams": 53,
+      "token_jaccard": 1.0,
+      "a_text": "آتش است این بانگِ نای و، نیست، باد\tهر كه این آتش ندارد، نیست باد",
+      "b_text": "آتش است این بانگِ نای و، نیست، باد\tهر كه این آتش ندارد، نیست باد"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 11,
+      "b_file": "neynameh.txt",
+      "b_line": 11,
+      "similarity": 1.0,
+      "shared_ngrams": 35,
+      "token_jaccard": 1.0,
+      "a_text": "آتش ِعشق است كاندر نی فتاد\tجوشش عشق است كاندر می   فتاد",
+      "b_text": "آتش ِعشق است كاندر نی فتاد\tجوشش عشق است كاندر می   فتاد"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 12,
+      "b_file": "neynameh.txt",
+      "b_line": 12,
+      "similarity": 1.0,
+      "shared_ngrams": 42,
+      "token_jaccard": 1.0,
+      "a_text": "نی حریف هر كه از یاری بُرید\tپرده هایش پرده های ما درید",
+      "b_text": "نی حریف هر كه از یاری بُرید\tپرده هایش پرده های ما درید"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 13,
+      "b_file": "neynameh.txt",
+      "b_line": 13,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "همچو نی زهری و تریاقی كه دید ؟\tهمچو نی دمساز و مشتاقی كه دید ؟",
+      "b_text": "همچو نی زهری و تریاقی كه دید ؟\tهمچو نی دمساز و مشتاقی كه دید ؟"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 14,
+      "b_file": "neynameh.txt",
+      "b_line": 14,
+      "similarity": 1.0,
+      "shared_ngrams": 39,
+      "token_jaccard": 1.0,
+      "a_text": "نی حدیث راهِ پُر خون میكند\tقصه های عشق ِ مجنون میكند",
+      "b_text": "نی حدیث راهِ پُر خون میكند\tقصه های عشق ِ مجنون میكند"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 15,
+      "b_file": "daftar6/68.txt",
+      "b_line": 29,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "* دو دهان داریم گویا همچو نی\tیک دهان پنهانست در لبهای وی",
+      "b_text": "دو دهان داریم گویا همچو نی\tیك دهان پنهانست در لبهای وی"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 15,
+      "b_file": "neynameh.txt",
+      "b_line": 15,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "* دو دهان داریم گویا همچو نی\tیک دهان پنهانست در لبهای وی",
+      "b_text": "* دو دهان داریم گویا همچو نی\tیک دهان پنهانست در لبهای وی"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 16,
+      "b_file": "neynameh.txt",
+      "b_line": 16,
+      "similarity": 1.0,
+      "shared_ngrams": 45,
+      "token_jaccard": 1.0,
+      "a_text": "* یکدهان نالان شده سوی شما\tهای و هوئی در فکنده در سما",
+      "b_text": "* یکدهان نالان شده سوی شما\tهای و هوئی در فکنده در سما"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 17,
+      "b_file": "neynameh.txt",
+      "b_line": 17,
+      "similarity": 1.0,
+      "shared_ngrams": 53,
+      "token_jaccard": 1.0,
+      "a_text": "* لیک داند، هر که او را منظر است\tکاین دهان این سری هم، زآن سَر است",
+      "b_text": "* لیک داند، هر که او را منظر است\tکاین دهان این سری هم، زآن سَر است"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 18,
+      "b_file": "daftar6/68.txt",
+      "b_line": 32,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "* دمدمه این نای از دمهای اوست\tهای و هوی روح از هیهای اوست",
+      "b_text": "دمدمۀ این نای از دمهای اوست\tهای و هوی روح از هیهای اوست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 18,
+      "b_file": "neynameh.txt",
+      "b_line": 18,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "* دمدمه این نای از دمهای اوست\tهای و هوی روح از هیهای اوست",
+      "b_text": "* دمدمه این نای از دمهای اوست\tهای و هوی روح از هیهای اوست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 19,
+      "b_file": "neynameh.txt",
+      "b_line": 19,
+      "similarity": 1.0,
+      "shared_ngrams": 51,
+      "token_jaccard": 1.0,
+      "a_text": "محرم این هوش، جز بی هوش نیست\tمر زبان را مشتری، جز گوش نیست",
+      "b_text": "محرم این هوش، جز بی هوش نیست\tمر زبان را مشتری، جز گوش نیست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 25,
+      "b_file": "daftar1/94.txt",
+      "b_line": 53,
+      "similarity": 1.0,
+      "shared_ngrams": 45,
+      "token_jaccard": 1.0,
+      "a_text": "* باده در جوشش گدای جوش ِ ماست\tچرخ در گردش اسیر هوش ِ ماست",
+      "b_text": "باده در جوشش گدای جوش ماست\tچرخ در گردش اسیر هوش ماست"
+    },
+    {
+      "a_file": "daftar1/11.txt",
+      "a_line": 85,
+      "b_file": "daftar1/118.txt",
+      "b_line": 10,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "حرف درویشان بدزدد مردِ دون\tتا بخواند بر سلیمی زان فسون",
+      "b_text": "* حرف درویشان بدزدد مردِ دون\tتا بخواند بر سلیمی زآن فسون"
+    },
+    {
+      "a_file": "daftar2/10.txt",
+      "a_line": 8,
+      "b_file": "daftar6/45.txt",
+      "b_line": 45,
+      "similarity": 1.0,
+      "shared_ngrams": 42,
+      "token_jaccard": 1.0,
+      "a_text": "* جاهل ار با تو نماید همدلی\tعاقبت زخمت زند از جاهلی",
+      "b_text": "جاهل ار با تو نماید همدلی\tعاقبت زخمت زند از جاهلی"
+    },
+    {
+      "a_file": "daftar3/119.txt",
+      "a_line": 20,
+      "b_file": "daftar6/35.txt",
+      "b_line": 32,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "جان جملۀ معجزات این است خَود\tكه ببخشد مرده را جان ابد",
+      "b_text": "* جان ِ جمله معجزات این است خَود\tکه ببخشد مرده را جان ِ ابَد"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 2,
+      "b_file": "daftar4/155.txt",
+      "b_line": 2,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "هین بگو احوال آن خسته جگر\tكز بخاری دور ماندیم ای پسر",
+      "b_text": "هین بگو احوال آن خسته جگر\tكز بخاری دور ماندیم ای پسر"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 3,
+      "b_file": "daftar4/155.txt",
+      "b_line": 3,
+      "similarity": 1.0,
+      "shared_ngrams": 52,
+      "token_jaccard": 1.0,
+      "a_text": "كان جوان، در جست و جو بُد هفت سال\tاز خیال وصل گشته چون خیال ",
+      "b_text": "كان جوان، در جست و جو بُد هفت سال\tاز خیال وصل گشته چون خیال "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 4,
+      "b_file": "daftar4/155.txt",
+      "b_line": 4,
+      "similarity": 1.0,
+      "shared_ngrams": 37,
+      "token_jaccard": 1.0,
+      "a_text": "سایۀ حق بر سر بنده بود\tعاقبت جوینده یابنده بود",
+      "b_text": "سایۀ حق بر سر بنده بود\tعاقبت جوینده یابنده بود"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 5,
+      "b_file": "daftar4/155.txt",
+      "b_line": 5,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "گفت پیغمبر كه: چون كوبی دری\tعاقبت ز آن در برون آید سری ",
+      "b_text": "گفت پیغمبر كه: چون كوبی دری\tعاقبت ز آن در برون آید سری "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 6,
+      "b_file": "daftar4/155.txt",
+      "b_line": 6,
+      "similarity": 1.0,
+      "shared_ngrams": 41,
+      "token_jaccard": 1.0,
+      "a_text": "چون نشینی بر سر كوی كسی\tعاقبت بینی تو هم روی كسی ",
+      "b_text": "چون نشینی بر سر كوی كسی\tعاقبت بینی تو هم روی كسی "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 7,
+      "b_file": "daftar4/155.txt",
+      "b_line": 7,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "چون ز چاهی می َكنی هر روز خاك\tعاقبت اندر رسی در آب پاك ",
+      "b_text": "چون ز چاهی می َكنی هر روز خاك\tعاقبت اندر رسی در آب پاك "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 8,
+      "b_file": "daftar4/155.txt",
+      "b_line": 8,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "جمله دانند این، اگر تو نگروی\tهر چه میكاریش، روزی بدروی ",
+      "b_text": "جمله دانند این، اگر تو نگروی\tهر چه میكاریش، روزی بدروی "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 9,
+      "b_file": "daftar4/155.txt",
+      "b_line": 9,
+      "similarity": 1.0,
+      "shared_ngrams": 45,
+      "token_jaccard": 1.0,
+      "a_text": "سنگ بر آهن زدی، آتش بجَست\tاین بباشد، ور نباشد نادر است ",
+      "b_text": "سنگ بر آهن زدی، آتش بجَست\tاین بباشد، ور نباشد نادر است "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 10,
+      "b_file": "daftar4/155.txt",
+      "b_line": 10,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "آن كه  روزی نیستش  بَخت و نجات\tننگرد عقلش، مگر در نادرات ",
+      "b_text": "آن كه  روزی نیستش  بَخت و نجات\tننگرد عقلش، مگر در نادرات "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 11,
+      "b_file": "daftar4/155.txt",
+      "b_line": 11,
+      "similarity": 1.0,
+      "shared_ngrams": 54,
+      "token_jaccard": 1.0,
+      "a_text": "كان فلان كس، كِشت كرد و بَر نداشت\tو آن صدف بُرد و، صدف گوهر نداشت ",
+      "b_text": "كان فلان كس، كِشت كرد و بَر نداشت\tو آن صدف بُرد و، صدف گوهر نداشت "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 12,
+      "b_file": "daftar4/155.txt",
+      "b_line": 12,
+      "similarity": 1.0,
+      "shared_ngrams": 43,
+      "token_jaccard": 1.0,
+      "a_text": "بلعم باعور و ابلیس لعین\tسود نامدشان عبادتها و دین ",
+      "b_text": "بلعم باعور و ابلیس لعین\tسود نامدشان عبادتها و دین "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 13,
+      "b_file": "daftar4/155.txt",
+      "b_line": 13,
+      "similarity": 1.0,
+      "shared_ngrams": 39,
+      "token_jaccard": 1.0,
+      "a_text": "صد هزاران انبیا و رهروان\tناید اندر خاطر آن بد گمان ",
+      "b_text": "صد هزاران انبیا و رهروان\tناید اندر خاطر آن بد گمان "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 14,
+      "b_file": "daftar4/155.txt",
+      "b_line": 14,
+      "similarity": 1.0,
+      "shared_ngrams": 51,
+      "token_jaccard": 1.0,
+      "a_text": "این دو را گیرد كه تاریكی دهد\tدر دلش ادبار جز این كی نهد ؟",
+      "b_text": "این دو را گیرد كه تاریكی دهد\tدر دلش ادبار جز این كی نهد ؟"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 15,
+      "b_file": "daftar4/155.txt",
+      "b_line": 15,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "بس كسا كه نان خورد، دلشاد او\tمرگ او گردد، بگیرد در گلو",
+      "b_text": "بس كسا كه نان خورد، دلشاد او\tمرگ او گردد، بگیرد در گلو"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 16,
+      "b_file": "daftar4/155.txt",
+      "b_line": 16,
+      "similarity": 1.0,
+      "shared_ngrams": 52,
+      "token_jaccard": 1.0,
+      "a_text": "پس تو ای ادبار، رو نان هم مخَور\tتا نیفتی همچو او در شور و شر",
+      "b_text": "پس تو ای ادبار، رو نان هم مخَور\tتا نیفتی همچو او در شور و شر"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 17,
+      "b_file": "daftar4/155.txt",
+      "b_line": 17,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "صد هزاران خلق نانها میخورند\tزور می یابند و جان می پرورند",
+      "b_text": "صد هزاران خلق نانها میخورند\tزور می یابند و جان می پرورند"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 18,
+      "b_file": "daftar4/155.txt",
+      "b_line": 18,
+      "similarity": 1.0,
+      "shared_ngrams": 50,
+      "token_jaccard": 1.0,
+      "a_text": "تو بدان نادر كجا افتاده ای ؟\tگر نه محرومی و ابله زاده ای",
+      "b_text": "تو بدان نادر كجا افتاده ای ؟\tگر نه محرومی و ابله زاده ای"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 19,
+      "b_file": "daftar4/155.txt",
+      "b_line": 19,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "این جهان پر آفتاب و نور ماه\tتو بهشته، سر فرو برده به چاه ",
+      "b_text": "این جهان پر آفتاب و نور ماه\tتو بهشته، سر فرو برده به چاه "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 20,
+      "b_file": "daftar4/155.txt",
+      "b_line": 20,
+      "similarity": 1.0,
+      "shared_ngrams": 52,
+      "token_jaccard": 1.0,
+      "a_text": "كه اگر حق است، پس كو روشنی ؟\tسر برآر از چاه و، بنگر ای دنی ",
+      "b_text": "كه اگر حق است، پس كو روشنی ؟\tسر برآر از چاه و، بنگر ای دنی "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 21,
+      "b_file": "daftar4/155.txt",
+      "b_line": 21,
+      "similarity": 1.0,
+      "shared_ngrams": 58,
+      "token_jaccard": 1.0,
+      "a_text": "جمله عالم، شرق و غرب آن نور یافت\tتا تو در چاهی، نخواهد بر تو تافت ",
+      "b_text": "جمله عالم، شرق و غرب آن نور یافت\tتا تو در چاهی، نخواهد بر تو تافت "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 22,
+      "b_file": "daftar4/155.txt",
+      "b_line": 22,
+      "similarity": 1.0,
+      "shared_ngrams": 51,
+      "token_jaccard": 1.0,
+      "a_text": "چَه رها كن، رو به ایوان و كروم\tكم ستیز اینجا بدان كاللـّج شوم ",
+      "b_text": "چَه رها كن، رو به ایوان و كروم\tكم ستیز اینجا بدان كاللـّج شوم "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 23,
+      "b_file": "daftar4/155.txt",
+      "b_line": 23,
+      "similarity": 1.0,
+      "shared_ngrams": 52,
+      "token_jaccard": 1.0,
+      "a_text": "هین مگو: كاینك فلانی كِشت كرد\tدر فلان سال و، ملخ كِشتش بخَورد",
+      "b_text": "هین مگو: كاینك فلانی كِشت كرد\tدر فلان سال و، ملخ كِشتش بخَورد"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 24,
+      "b_file": "daftar4/155.txt",
+      "b_line": 24,
+      "similarity": 1.0,
+      "shared_ngrams": 53,
+      "token_jaccard": 1.0,
+      "a_text": "پس چرا كارم؟ كه اینجا خوف هست\tمن چرا افشانم این گندم ز دست ؟",
+      "b_text": "پس چرا كارم؟ كه اینجا خوف هست\tمن چرا افشانم این گندم ز دست ؟"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 25,
+      "b_file": "daftar4/155.txt",
+      "b_line": 25,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "* هین مکن استیزه، رو و کار کُن\tبا توکل کِشت کن، بشنو سخُن",
+      "b_text": "* هین مکن استیزه، رو و کار کُن\tبا توکل کِشت کن، بشنو سخُن"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 26,
+      "b_file": "daftar4/155.txt",
+      "b_line": 26,
+      "similarity": 1.0,
+      "shared_ngrams": 45,
+      "token_jaccard": 1.0,
+      "a_text": "* هر که استیزه کند بر رو فتد\tآنچنان کو بر نخیزد تا ابد",
+      "b_text": "* هر که استیزه کند بر رو فتد\tآنچنان کو بر نخیزد تا ابد"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 27,
+      "b_file": "daftar4/155.txt",
+      "b_line": 27,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "وآنكه او نگذاشت كِشت و كار را\tپُر  ُكند كوریّ تو انبار را",
+      "b_text": "وآنكه او نگذاشت كِشت و كار را\tپُر  ُكند كوریّ تو انبار را"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 28,
+      "b_file": "daftar4/155.txt",
+      "b_line": 28,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "زین بیان بگذر، زمانی باز ران\tجانب احوال آن عاشق جوان",
+      "b_text": "زین بیان بگذر، زمانی باز ران\tجانب احوال آن عاشق جوان"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 29,
+      "b_file": "daftar4/155.txt",
+      "b_line": 29,
+      "similarity": 1.0,
+      "shared_ngrams": 44,
+      "token_jaccard": 1.0,
+      "a_text": "چون دری میكوفت او از سلوتی\tعاقبت دریافت روزی خلوتی ",
+      "b_text": "چون دری میكوفت او از سلوتی\tعاقبت دریافت روزی خلوتی "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 30,
+      "b_file": "daftar4/155.txt",
+      "b_line": 30,
+      "similarity": 1.0,
+      "shared_ngrams": 50,
+      "token_jaccard": 1.0,
+      "a_text": "جست از بیم عسس، او شب به باغ\tیار خود را یافت با شمع و چراغ ",
+      "b_text": "جست از بیم عسس، او شب به باغ\tیار خود را یافت با شمع و چراغ "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 31,
+      "b_file": "daftar4/155.txt",
+      "b_line": 31,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "گفت سازندۀ سبب را آن نفس:\tای خدا، تو رحمتی كن بر عسس ",
+      "b_text": "گفت سازندۀ سبب را آن نفس:\tای خدا، تو رحمتی كن بر عسس "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 32,
+      "b_file": "daftar4/155.txt",
+      "b_line": 32,
+      "similarity": 1.0,
+      "shared_ngrams": 43,
+      "token_jaccard": 1.0,
+      "a_text": "ناشناسا، تو سببها كرده ای\tاز در دوزخ بهشتم بُرده ای ",
+      "b_text": "ناشناسا، تو سببها كرده ای\tاز در دوزخ بهشتم بُرده ای "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 33,
+      "b_file": "daftar4/155.txt",
+      "b_line": 33,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "بهر آن كردی سبب این كار را\tتا ندارم خوار من یك خار را",
+      "b_text": "بهر آن كردی سبب این كار را\tتا ندارم خوار من یك خار را"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 34,
+      "b_file": "daftar4/155.txt",
+      "b_line": 34,
+      "similarity": 1.0,
+      "shared_ngrams": 43,
+      "token_jaccard": 1.0,
+      "a_text": "در شكستِ پای، بخشد حق، پری\tهم ز قعر چاه بگشاید دری ",
+      "b_text": "در شكستِ پای، بخشد حق، پری\tهم ز قعر چاه بگشاید دری "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 35,
+      "b_file": "daftar4/155.txt",
+      "b_line": 35,
+      "similarity": 1.0,
+      "shared_ngrams": 43,
+      "token_jaccard": 1.0,
+      "a_text": "* هر چه آن بر تو کراهیت بود\tچون حقیقت بنگری رحمت بود",
+      "b_text": "* هر چه آن بر تو کراهیت بود\tچون حقیقت بنگری رحمت بود"
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 36,
+      "b_file": "daftar4/155.txt",
+      "b_line": 36,
+      "similarity": 1.0,
+      "shared_ngrams": 50,
+      "token_jaccard": 1.0,
+      "a_text": "تو مبین كه بر درختی یا به چاه\tتو مرا بین كه منم مفتاح راه ",
+      "b_text": "تو مبین كه بر درختی یا به چاه\tتو مرا بین كه منم مفتاح راه "
+    },
+    {
+      "a_file": "daftar3/235.txt",
+      "a_line": 37,
+      "b_file": "daftar4/155.txt",
+      "b_line": 37,
+      "similarity": 1.0,
+      "shared_ngrams": 46,
+      "token_jaccard": 1.0,
+      "a_text": "* گر تو خواهی باقی این گفت وگو\tای اخی، در دفتر چارم بجو",
+      "b_text": "* گر تو خواهی باقی این گفت وگو\tای اخی، در دفتر چارم بجو"
+    },
+    {
+      "a_file": "daftar5/50.txt",
+      "a_line": 8,
+      "b_file": "daftar6/84.txt",
+      "b_line": 92,
+      "similarity": 1.0,
+      "shared_ngrams": 40,
+      "token_jaccard": 1.0,
+      "a_text": "عدل چه بود؟ آب ده اشجار را\tظلم چه بود؟ آب دادن خار را",
+      "b_text": "* عدل چه بود؟ آب دِه اشجار را\tظلم چه بود؟ آب دادن خار را"
+    },
+    {
+      "a_file": "daftar6/140.txt",
+      "a_line": 19,
+      "b_file": "daftar6/141.txt",
+      "b_line": 18,
+      "similarity": 1.0,
+      "shared_ngrams": 44,
+      "token_jaccard": 1.0,
+      "a_text": "* همچنان نمرود  آن الطاف را\tزیر پا بنهاد از جهل و عمی",
+      "b_text": "همچنان نمرود  آن الطاف را\tزیر پا بنهاد  از جهل و عمی"
+    },
+    {
+      "a_file": "daftar6/68.txt",
+      "a_line": 29,
+      "b_file": "neynameh.txt",
+      "b_line": 15,
+      "similarity": 1.0,
+      "shared_ngrams": 48,
+      "token_jaccard": 1.0,
+      "a_text": "دو دهان داریم گویا همچو نی\tیك دهان پنهانست در لبهای وی",
+      "b_text": "* دو دهان داریم گویا همچو نی\tیک دهان پنهانست در لبهای وی"
+    },
+    {
+      "a_file": "daftar6/68.txt",
+      "a_line": 32,
+      "b_file": "neynameh.txt",
+      "b_line": 18,
+      "similarity": 1.0,
+      "shared_ngrams": 47,
+      "token_jaccard": 1.0,
+      "a_text": "دمدمۀ این نای از دمهای اوست\tهای و هوی روح از هیهای اوست",
+      "b_text": "* دمدمه این نای از دمهای اوست\tهای و هوی روح از هیهای اوست"
+    },
+    {
+      "a_file": "daftar1/6.txt",
+      "a_line": 16,
+      "b_file": "daftar5/187.txt",
+      "b_line": 48,
+      "similarity": 0.990991,
+      "shared_ngrams": 43,
+      "token_jaccard": 0.857143,
+      "a_text": "* چون سخن در وصف این حالت رسید\tهم قلم بشکست و هم کاغذ درید",
+      "b_text": "چون سخن در وصفِ آن حالت رسید\tهم قلم بشكست و هم كاغذ درید"
+    },
+    {
+      "a_file": "daftar2/1.txt",
+      "a_line": 84,
+      "b_file": "daftar4/65.txt",
+      "b_line": 45,
+      "similarity": 0.990826,
+      "shared_ngrams": 42,
+      "token_jaccard": 0.928571,
+      "a_text": "در جهان هر چیز چیزی جذب كرد\tگرم گرمی را كشید و سرد سرد",
+      "b_text": "* در جهان هر چیز چیزی جذب کرد\tگرم گرمی را کشید و سرد، سرد"
+    },
+    {
+      "a_file": "daftar1/124.txt",
+      "a_line": 22,
+      "b_file": "daftar5/185.txt",
+      "b_line": 31,
+      "similarity": 0.990476,
+      "shared_ngrams": 39,
+      "token_jaccard": 0.785714,
+      "a_text": "از فراق تلخ می گویی سخُن\tهر چه خواهی كن، ولیكن این مكن",
+      "b_text": "از فراق ِ تلخ میگوئی سخُن\tهر چه خواهی كن، ولیكن این مكن"
+    },
+    {
+      "a_file": "daftar2/45.txt",
+      "a_line": 9,
+      "b_file": "daftar3/156.txt",
+      "b_line": 5,
+      "similarity": 0.990291,
+      "shared_ngrams": 38,
+      "token_jaccard": 0.8,
+      "a_text": "هر كجا دردی، دوا آن جا رود\tهر كجا فقری، نوا آنجا رود",
+      "b_text": "هر كجا دردی، دوا آنجا رود\tهر كجا فقری، نوا آنجا رود"
+    },
+    {
+      "a_file": "daftar6/1.txt",
+      "a_line": 16,
+      "b_file": "daftar6/71.txt",
+      "b_line": 21,
+      "similarity": 0.990291,
+      "shared_ngrams": 42,
+      "token_jaccard": 0.8,
+      "a_text": "مَه فشاند نور و سگ عوعو كند\tهر كسی بر خلقتِ خود میتند",
+      "b_text": "مه فشاند نور و سگ عوعو كند\tهر کسی بر خلقتِ خود می تند"
+    },
+    {
+      "a_file": "daftar1/177.txt",
+      "a_line": 12,
+      "b_file": "daftar1/99.txt",
+      "b_line": 5,
+      "similarity": 0.990099,
+      "shared_ngrams": 42,
+      "token_jaccard": 0.833333,
+      "a_text": "* ایخدا ای فضل تو حاجت روا\tبا تو یاد هیچ کس نبود روا",
+      "b_text": "ای خدا ای فضل تو حاجت روا\tبا تو یاد هیچ كس نبود روا"
+    },
+    {
+      "a_file": "daftar2/45.txt",
+      "a_line": 12,
+      "b_file": "daftar3/156.txt",
+      "b_line": 14,
+      "similarity": 0.989899,
+      "shared_ngrams": 37,
+      "token_jaccard": 0.818182,
+      "a_text": "* تا سقاهم ربهم آید خطاب\tتشنه باش، الله اعلم بالصواب",
+      "b_text": "تا سَقاهُمْ رَبُّهُمْ آید خطاب\tتشنه باش الله أعلم بالصواب"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 26,
+      "b_file": "daftar1/94.txt",
+      "b_line": 54,
+      "similarity": 0.983333,
+      "shared_ngrams": 33,
+      "token_jaccard": 0.8,
+      "a_text": "* باده از ما مست شد، نی ما از او\tقالب از ما هست شد، نی ما از او",
+      "b_text": "باده از ما مست شد نی ما از او\tقالب از ما هست شد نی ما از او"
+    },
+    {
+      "a_file": "daftar1/57.txt",
+      "a_line": 17,
+      "b_file": "daftar4/35.txt",
+      "b_line": 6,
+      "similarity": 0.982143,
+      "shared_ngrams": 37,
+      "token_jaccard": 0.733333,
+      "a_text": "* احمد و بوجهل در بتخانه رفت\tزین شدن، تا آن شدن فرقیست زفت",
+      "b_text": "احمد و بو جهل در بُتخانه رفت\tزین شدن تا آن شدن فرقیست زفت"
+    },
+    {
+      "a_file": "daftar1/81.txt",
+      "a_line": 17,
+      "b_file": "daftar2/45.txt",
+      "b_line": 16,
+      "similarity": 0.981132,
+      "shared_ngrams": 39,
+      "token_jaccard": 0.785714,
+      "a_text": "* پنبه وسواس بیرون کن ز گوش\tتا بگوشت آید از گردون خروش",
+      "b_text": "پنبۀ وسواس بیرون كن ز گوش\tتا به گوشت آید از گردون خروش"
+    },
+    {
+      "a_file": "daftar2/45.txt",
+      "a_line": 10,
+      "b_file": "daftar3/156.txt",
+      "b_line": 6,
+      "similarity": 0.981132,
+      "shared_ngrams": 41,
+      "token_jaccard": 0.888889,
+      "a_text": "* هر کجا مشکل، جواب آنجا رود\tهر کجا پستیست، آب آنجا دود",
+      "b_text": "هر كجا مشكل، جواب آنجا رود\tهر كجا پستیست، آب آنجا رود"
+    },
+    {
+      "a_file": "daftar2/45.txt",
+      "a_line": 20,
+      "b_file": "daftar5/109.txt",
+      "b_line": 19,
+      "similarity": 0.981132,
+      "shared_ngrams": 40,
+      "token_jaccard": 0.857143,
+      "a_text": "داروی مردی كن و عنین مپوی\tتا برون آیند صد گون خوب روی",
+      "b_text": "* داروی مردی کن و عنین مپوی\tتا بروی آیند صد گون خوب روی"
+    },
+    {
+      "a_file": "daftar6/144.txt",
+      "a_line": 18,
+      "b_file": "daftar6/145.txt",
+      "b_line": 6,
+      "similarity": 0.981132,
+      "shared_ngrams": 34,
+      "token_jaccard": 0.714286,
+      "a_text": "* هست باقی شرح این لیکن درون\tبسته شد دیگر نمی آید برون",
+      "b_text": "هست باقی شرح این، لیکن درون\tبسته شد، دیگر نمی آید برون"
+    },
+    {
+      "a_file": "daftar1/178.txt",
+      "a_line": 5,
+      "b_file": "daftar2/31.txt",
+      "b_line": 14,
+      "similarity": 0.980769,
+      "shared_ngrams": 38,
+      "token_jaccard": 0.769231,
+      "a_text": "* برگ بی برگی تو را چون برگ شد\tجان باقی یافتی و، مرگ شد",
+      "b_text": "برگ بی برگی ترا چون برگ شد\tجان باقی یافتی و، مرگ شد"
+    },
+    {
+      "a_file": "daftar2/45.txt",
+      "a_line": 11,
+      "b_file": "daftar3/156.txt",
+      "b_line": 7,
+      "similarity": 0.980769,
+      "shared_ngrams": 39,
+      "token_jaccard": 0.8,
+      "a_text": "* آب کم جو، تشنگی آور بدست\tتا بجوشد آبت از بالا و پست",
+      "b_text": "آب كم جو، تشنگی آور به دست\tتا بجوشد آبت از بالا و پست"
+    },
+    {
+      "a_file": "daftar3/197.txt",
+      "a_line": 3,
+      "b_file": "daftar5/81.txt",
+      "b_line": 19,
+      "similarity": 0.98,
+      "shared_ngrams": 31,
+      "token_jaccard": 0.636364,
+      "a_text": "* منبلم، بی زخم ناساید تنم\tعاشقم بر زخمها، بر می تنم",
+      "b_text": "منبلم، بی زخم ناساید تنم\tعاشقم، بر زخمها بر می تنم"
+    },
+    {
+      "a_file": "daftar4/141.txt",
+      "a_line": 15,
+      "b_file": "daftar4/56.txt",
+      "b_line": 44,
+      "similarity": 0.979592,
+      "shared_ngrams": 32,
+      "token_jaccard": 0.642857,
+      "a_text": "کاشکی کاو آ  ِشنا ناموختی\tتا طمع در نوح و کشتی دوختی",
+      "b_text": "كاشكی او آشنا ناموختی\tتا طمع در نوح و كشتی دوختی"
+    },
+    {
+      "a_file": "daftar1/57.txt",
+      "a_line": 18,
+      "b_file": "daftar4/35.txt",
+      "b_line": 7,
+      "similarity": 0.965517,
+      "shared_ngrams": 29,
+      "token_jaccard": 0.642857,
+      "a_text": "* این در آید، سر نهند آنرا بتان\tوآن در آید، سر نهد چون امّتان",
+      "b_text": "این در آید، سر نهند او را بتان\tآن در آید، سر نهد چون امتان"
+    },
+    {
+      "a_file": "daftar1/160.txt",
+      "a_line": 17,
+      "b_file": "daftar2/30.txt",
+      "b_line": 37,
+      "similarity": 0.960784,
+      "shared_ngrams": 30,
+      "token_jaccard": 0.461538,
+      "a_text": "گه یمینش میبرد گاهی یسار\tگه گلستان میکند، گاهیش خار",
+      "b_text": "گه یمینش می برد گاهی یسار\tگه گلستانش كند، گاهیش خار"
+    },
+    {
+      "a_file": "daftar2/10.txt",
+      "a_line": 61,
+      "b_file": "daftar5/5.txt",
+      "b_line": 18,
+      "similarity": 0.960784,
+      "shared_ngrams": 35,
+      "token_jaccard": 0.9,
+      "a_text": "تا نگرید ابر کی خندد چمن\tتا نگرید طفل کی جوشد لبن",
+      "b_text": "تا نگرید ابر كی خندد چمن ؟\tتا نگرید طفل كی جوشد لبن ؟"
+    },
+    {
+      "a_file": "daftar2/6.txt",
+      "a_line": 8,
+      "b_file": "daftar6/1.txt",
+      "b_line": 118,
+      "similarity": 0.957983,
+      "shared_ngrams": 40,
+      "token_jaccard": 0.8,
+      "a_text": "* فکر چه؟ آنجا همه نور است پاک\tبهر توست این لفظ فکر ای فکرناک",
+      "b_text": "فكر كو؟ آنجا همه نور است پاك\tبهر توست این لفظِ فكر، ای فكرناك"
+    },
+    {
+      "a_file": "daftar5/107.txt",
+      "a_line": 2,
+      "b_file": "daftar6/35.txt",
+      "b_line": 31,
+      "similarity": 0.948454,
+      "shared_ngrams": 31,
+      "token_jaccard": 0.769231,
+      "a_text": "شیخ نورانی  ز رَه آگه كند\tپاسخش هم نور را همره كند",
+      "b_text": "* شیخ ِ نورانی ز رَه آگه کند\tبا سخن هم نور را همره کند"
+    },
+    {
+      "a_file": "daftar1/56.txt",
+      "a_line": 6,
+      "b_file": "daftar1/92.txt",
+      "b_line": 33,
+      "similarity": 0.942308,
+      "shared_ngrams": 29,
+      "token_jaccard": 0.615385,
+      "a_text": "مردمش، چون مردمك دیدند خرد\tدر بزرگی مردمك، كس ره نبرد",
+      "b_text": "مردمش چون مردمک دیدند خُرد\tدر بزرگی مردمک کس پی نبرد"
+    },
+    {
+      "a_file": "daftar1/23.txt",
+      "a_line": 23,
+      "b_file": "daftar1/6.txt",
+      "b_line": 36,
+      "similarity": 0.938053,
+      "shared_ngrams": 41,
+      "token_jaccard": 0.714286,
+      "a_text": "این ثنا گفتن ز من، ترك ثناست\tكاین دلیل هستی و، هستی خطاست",
+      "b_text": "* خود ثنا گفتن ز من، ترک ثناست\tکاین دلیل هستی و هستی خطاست"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 16,
+      "b_file": "daftar6/68.txt",
+      "b_line": 30,
+      "similarity": 0.932039,
+      "shared_ngrams": 33,
+      "token_jaccard": 0.642857,
+      "a_text": "* یکدهان نالان شده سوی شما\tهای و هوئی در فکنده در سما",
+      "b_text": "یك دهان نالان شده سوی سما\tهای و هوئی در فكنده در هوا"
+    },
+    {
+      "a_file": "daftar2/21.txt",
+      "a_line": 40,
+      "b_file": "daftar6/83.txt",
+      "b_line": 23,
+      "similarity": 0.932039,
+      "shared_ngrams": 34,
+      "token_jaccard": 0.642857,
+      "a_text": "* درگذر از فضل و از چستی و فن\tکار خدمت دارد و ُخلق حسن",
+      "b_text": "در گذر از فضل و از جلدیّ و فن\tكار خدمت دارد و  ُخلق ِ حسن"
+    },
+    {
+      "a_file": "daftar6/68.txt",
+      "a_line": 30,
+      "b_file": "neynameh.txt",
+      "b_line": 16,
+      "similarity": 0.932039,
+      "shared_ngrams": 33,
+      "token_jaccard": 0.642857,
+      "a_text": "یك دهان نالان شده سوی سما\tهای و هوئی در فكنده در هوا",
+      "b_text": "* یکدهان نالان شده سوی شما\tهای و هوئی در فکنده در سما"
+    },
+    {
+      "a_file": "daftar2/21.txt",
+      "a_line": 65,
+      "b_file": "daftar3/1.txt",
+      "b_line": 34,
+      "similarity": 0.925926,
+      "shared_ngrams": 30,
+      "token_jaccard": 0.647059,
+      "a_text": "* پس فقیر آن است کو خود را دهد\tآب حیوانی که ماند تا ابد",
+      "b_text": "پس كریم آن است، كاو خود را دهد\tآب حیوانی كه ماند تا ابد"
+    },
+    {
+      "a_file": "daftar1/2.txt",
+      "a_line": 22,
+      "b_file": "daftar5/71.txt",
+      "b_line": 29,
+      "similarity": 0.924528,
+      "shared_ngrams": 26,
+      "token_jaccard": 0.666667,
+      "a_text": "* چون قضا آید، طبیب ابله شود\tآن دوا در نفع خود گمره شود",
+      "b_text": "چون قضا آید طبیب ابله شود\tو آن دوا در نفع هم  گمره شود"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 27,
+      "b_file": "daftar1/138.txt",
+      "b_line": 16,
+      "similarity": 0.923077,
+      "shared_ngrams": 29,
+      "token_jaccard": 0.666667,
+      "a_text": "* بر سماع راست هر تن چیر نیست\tطعمه هر مرغکی انجیر نیست",
+      "b_text": "بر سماع راست هر كس چیر نیست\tلقمۀ هر مرغكی انجیر نیست"
+    },
+    {
+      "a_file": "daftar2/68.txt",
+      "a_line": 19,
+      "b_file": "daftar4/107.txt",
+      "b_line": 10,
+      "similarity": 0.92,
+      "shared_ngrams": 30,
+      "token_jaccard": 0.642857,
+      "a_text": "اوست بر هر پادشاهی پادشا\tکار ساز یفعل الله ما یشا",
+      "b_text": "* اوست بر هر پادشاهی پادشا\tحکم او را یفعل الله ما یشا"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 20,
+      "b_file": "daftar6/68.txt",
+      "b_line": 33,
+      "similarity": 0.910891,
+      "shared_ngrams": 20,
+      "token_jaccard": 0.533333,
+      "a_text": "* گر نبودی ناله نی را ثمر\tنی جهانرا پُر نکردی از شکر",
+      "b_text": "گر نبودی با لبش نی را سمر\tنی جهان را پُر نكردی از شكر"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 17,
+      "b_file": "daftar6/68.txt",
+      "b_line": 31,
+      "similarity": 0.910569,
+      "shared_ngrams": 25,
+      "token_jaccard": 0.5,
+      "a_text": "* لیک داند، هر که او را منظر است\tکاین دهان این سری هم، زآن سَر است",
+      "b_text": "لیك داند هر كه او را منظر است\tكه فغان این سری هم ز آن سر است"
+    },
+    {
+      "a_file": "daftar6/68.txt",
+      "a_line": 31,
+      "b_file": "neynameh.txt",
+      "b_line": 17,
+      "similarity": 0.910569,
+      "shared_ngrams": 25,
+      "token_jaccard": 0.5,
+      "a_text": "لیك داند هر كه او را منظر است\tكه فغان این سری هم ز آن سر است",
+      "b_text": "* لیک داند، هر که او را منظر است\tکاین دهان این سری هم، زآن سَر است"
+    },
+    {
+      "a_file": "daftar1/1.txt",
+      "a_line": 41,
+      "b_file": "daftar1/32.txt",
+      "b_line": 14,
+      "similarity": 0.901639,
+      "shared_ngrams": 31,
+      "token_jaccard": 0.529412,
+      "a_text": "* چونکه  ُگل رفت و گلستان شد خراب\tبوی  ُگل را از که جوئیم؟ از  ُگلاب",
+      "b_text": "چونكه گل بگذشت و، گلشن شد خراب\tبوی گل را، از كه جوئیم؟ از گلاب"
+    }
+  ],
+  "near_duplicates_internal": [
+    {
+      "a_file": "daftar1/6.txt",
+      "a_line": 50,
+      "b_file": "daftar1/6.txt",
+      "b_line": 53,
+      "similarity": 0.982143,
+      "shared_ngrams": 41,
+      "token_jaccard": 0.714286,
+      "a_text": "فتنه و آشوب و خون ریزی مجوی\tبیش از این از شمس تبریزی مگوی",
+      "b_text": "فتنه و آشوب و خون ریزی مجو\tبیش از این از شمس تبریزی مگو"
+    },
+    {
+      "a_file": "daftar1/6.txt",
+      "a_line": 51,
+      "b_file": "daftar1/6.txt",
+      "b_line": 54,
+      "similarity": 0.96,
+      "shared_ngrams": 23,
+      "token_jaccard": 0.615385,
+      "a_text": "این ندارد آخر، از آغاز گوی\tرو تمام این حكایت باز گوی",
+      "b_text": "این ندارد آخر از آغاز گو\tرو تمام آن حکایت باز گو"
+    },
+    {
+      "a_file": "daftar3/41.txt",
+      "a_line": 21,
+      "b_file": "daftar3/41.txt",
+      "b_line": 40,
+      "similarity": 0.945455,
+      "shared_ngrams": 33,
+      "token_jaccard": 0.5625,
+      "a_text": "* چون عصا در دست موسی گشت مار\tجمله عالم را بدینسان میشمار",
+      "b_text": "چو عصا از دست موسی گشت مار\tجمله عالم را بدین سان میشمار"
+    }
+  ],
+  "internal_wide_by_file": {
+    "daftar1/6.txt": 2,
+    "daftar5/131.txt": 1,
+    "daftar3/41.txt": 1,
+    "daftar6/123.txt": 2,
+    "daftar2/108.txt": 1,
+    "daftar4/84.txt": 1,
+    "daftar2/41.txt": 1
+  },
+  "daftar6_68_internal_wide_count": 0,
+  "json_analysis": {
+    "queries": 18,
+    "records": 180,
+    "distinct_ids": 175,
+    "ids_in_more_than_one_query": {
+      "daftar4_poem71_beyt008": [
+        "neynameh_beyt001",
+        "neynameh_beyt013"
+      ],
+      "daftar4_poem84_beyt032": [
+        "neynameh_beyt007",
+        "neynameh_beyt018"
+      ],
+      "daftar2_poem30_beyt061": [
+        "neynameh_beyt009",
+        "neynameh_beyt016"
+      ],
+      "daftar4_poem5_beyt011": [
+        "neynameh_beyt010",
+        "neynameh_beyt017"
+      ],
+      "daftar1_poem160_beyt013": [
+        "neynameh_beyt010",
+        "neynameh_beyt017"
+      ]
+    },
+    "non_self_records": 162
+  },
+  "offsets": {
+    "zero": 174,
+    "non_zero": 1,
+    "details": [
+      {
+        "id": "daftar1_poem101_beyt021",
+        "claimed_file": "daftar1/101.txt",
+        "claimed_beyt": 21,
+        "actual_file": "daftar1/101.txt",
+        "actual_line": 22,
+        "actual_couplet_number": 21,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گوش را نزدیک کن کان دور نیست لیک نقل ان به تو دستور نیست",
+        "corpus_text": "گوش را نزدیك كن كان دور نیست\tلیك نقل آن به تو دستور نیست"
+      },
+      {
+        "id": "daftar1_poem104_beyt011",
+        "claimed_file": "daftar1/104.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar1/104.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جمله پندارند کاین خود دائم است واز قدم این جمله عالم قائم است",
+        "corpus_text": "جمله پندارند کاین خود دائم است\tواز قدم این جمله عالم قائم است"
+      },
+      {
+        "id": "daftar1_poem109_beyt004",
+        "claimed_file": "daftar1/109.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar1/109.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ان ندا که اصل هر بانگ و نواست خود ندا ان است و این باقی صداست",
+        "corpus_text": "آن ندا كه اصل هر بانگ و نواست\tخود ندا آن است و این باقی صداست"
+      },
+      {
+        "id": "daftar1_poem112_beyt036",
+        "claimed_file": "daftar1/112.txt",
+        "claimed_beyt": 36,
+        "actual_file": "daftar1/112.txt",
+        "actual_line": 37,
+        "actual_couplet_number": 36,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "داد خود از کس نیابم جز مگر زانکه هست از من به من نزدیکتر",
+        "corpus_text": "داد خود از كس نیابم جز مگر\tزآنكه هست از من به من نزدیكتر"
+      },
+      {
+        "id": "daftar1_poem121_beyt026",
+        "claimed_file": "daftar1/121.txt",
+        "claimed_beyt": 26,
+        "actual_file": "daftar1/121.txt",
+        "actual_line": 27,
+        "actual_couplet_number": 26,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* نام حق بستاند از تو داد من من به نام حق سپردم جان و تن",
+        "corpus_text": "* نام حق بستاند از تو داد من\tمن به نام حق سپردم جان و تن"
+      },
+      {
+        "id": "daftar1_poem128_beyt024",
+        "claimed_file": "daftar1/128.txt",
+        "claimed_beyt": 24,
+        "actual_file": "daftar1/128.txt",
+        "actual_line": 25,
+        "actual_couplet_number": 24,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر پیمبر فرد امد در جهان فرد بود و صد جهانش در نهان",
+        "corpus_text": "هر پیمبر فرد آمد در جهان\tفرد بود و صد جهانش در نهان"
+      },
+      {
+        "id": "daftar1_poem129_beyt014",
+        "claimed_file": "daftar1/129.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar1/129.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بیخبر کازار این ازار اوست اب این خم متصل با اب جوست",
+        "corpus_text": "بیخبر كآزار این آزار اوست\tآب این خم متصل با آب جوست"
+      },
+      {
+        "id": "daftar1_poem129_beyt042",
+        "claimed_file": "daftar1/129.txt",
+        "claimed_beyt": 42,
+        "actual_file": "daftar1/129.txt",
+        "actual_line": 43,
+        "actual_couplet_number": 42,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* گریه چون از حد گذشت و هایهای گریه های جان فزای دلربای",
+        "corpus_text": "* گریه چون از حد گذشت و هایهای\tگریه های جان فزای دلربای"
+      },
+      {
+        "id": "daftar1_poem133_beyt038",
+        "claimed_file": "daftar1/133.txt",
+        "claimed_beyt": 38,
+        "actual_file": "daftar1/133.txt",
+        "actual_line": 39,
+        "actual_couplet_number": 38,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "خود چه گویم پیش ان دُر این صدف نیست الا کف کف کف کف",
+        "corpus_text": "خود چه گویم پیش آن دُر این صدف\tنیست الا كف كف كف كف"
+      },
+      {
+        "id": "daftar1_poem133_beyt039",
+        "claimed_file": "daftar1/133.txt",
+        "claimed_beyt": 39,
+        "actual_file": "daftar1/133.txt",
+        "actual_line": 40,
+        "actual_couplet_number": 39,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "حقّ ان کف، حق ان دریای صاف که امتحانی نیست، این گفت و نه لاف",
+        "corpus_text": "حقّ آن كف، حق آن دریای صاف\tكه امتحانی نیست، این گفت و نه لاف"
+      },
+      {
+        "id": "daftar1_poem138_beyt025",
+        "claimed_file": "daftar1/138.txt",
+        "claimed_beyt": 25,
+        "actual_file": "daftar1/138.txt",
+        "actual_line": 26,
+        "actual_couplet_number": 25,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زانکه با جامه در ان سو راه نیست تن ز جان، جامه ز تن اگاه نیست",
+        "corpus_text": "زآنكه با جامه در آن سو راه نیست\tتن ز جان، جامه ز تن آگاه نیست"
+      },
+      {
+        "id": "daftar1_poem144_beyt002",
+        "claimed_file": "daftar1/144.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar1/144.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گر چه جسم نازکت را زور نیست لیک بی خورشید ما را نور نیست",
+        "corpus_text": "گر چه جسم نازکت را زور نیست\tلیك بی خورشید ما را نور نیست"
+      },
+      {
+        "id": "daftar1_poem14_beyt014",
+        "claimed_file": "daftar1/14.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar1/14.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "شاه بوئی برد از اسرار من متهم شد پیش شه گفتار من",
+        "corpus_text": "شاه بوئی برد از اسرار من\tمتهم شد پیش شه گفتار من"
+      },
+      {
+        "id": "daftar1_poem158_beyt048",
+        "claimed_file": "daftar1/158.txt",
+        "claimed_beyt": 48,
+        "actual_file": "daftar1/158.txt",
+        "actual_line": 49,
+        "actual_couplet_number": 48,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "انچنان که پرتو جان بر تن است پرتو ابدال بر جان من است",
+        "corpus_text": "آنچنان كه پرتو جان بر تن است\tپرتو ابدال بر جان من است"
+      },
+      {
+        "id": "daftar1_poem158_beyt049",
+        "claimed_file": "daftar1/158.txt",
+        "claimed_beyt": 49,
+        "actual_file": "daftar1/158.txt",
+        "actual_line": 50,
+        "actual_couplet_number": 49,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جان جان چون واکشد پا را ز جان جان چنان گردد که بی جان تن، بدان",
+        "corpus_text": "جان جان چون واكشد پا را ز جان\tجان چنان گردد كه بی جان تن، بدان"
+      },
+      {
+        "id": "daftar1_poem160_beyt013",
+        "claimed_file": "daftar1/160.txt",
+        "claimed_beyt": 13,
+        "actual_file": "daftar1/160.txt",
+        "actual_line": 14,
+        "actual_couplet_number": 13,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گردش این باد از معنی اوست همچو چرخی کو اسیر اب جوست",
+        "corpus_text": "گردش این باد از معنی اوست\tهمچو چرخی كو اسیر آب جوست"
+      },
+      {
+        "id": "daftar1_poem165_beyt024",
+        "claimed_file": "daftar1/165.txt",
+        "claimed_beyt": 24,
+        "actual_file": "daftar1/165.txt",
+        "actual_line": 25,
+        "actual_couplet_number": 24,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ز ان که محدود است و معدود است ان اینۀ دل را نباشد حد، بدان",
+        "corpus_text": "ز آن كه محدود است و معدود است آن\tآینۀ دل را نباشد حد، بدان"
+      },
+      {
+        "id": "daftar1_poem175_beyt025",
+        "claimed_file": "daftar1/175.txt",
+        "claimed_beyt": 25,
+        "actual_file": "daftar1/175.txt",
+        "actual_line": 26,
+        "actual_couplet_number": 25,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بیش از این، با خلق گفتن، روی نیست بحر را گنجایی اندر جوی نیست",
+        "corpus_text": "بیش از این، با خلق گفتن، روی نیست\tبحر را گنجایی اندر جوی نیست"
+      },
+      {
+        "id": "daftar1_poem1_beyt001",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بشنو از نی، چون حکایت میکند واز جدائی ها شکایت میکند",
+        "corpus_text": "بشنو از نی، چون حكایت میكند\tواز جدائی ها شكایت میكند"
+      },
+      {
+        "id": "daftar1_poem1_beyt002",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کز نیستان تا مرا ببریده اند از نفیرم مرد و زن نالیده اند",
+        "corpus_text": "کز نیستان تا مرا ببریده اند\tاز نفیرم مرد و زن نالیده اند"
+      },
+      {
+        "id": "daftar1_poem1_beyt003",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "سینه خواهم شرحه شرحه از فراق تا بگویم شرح درد اشتیاق",
+        "corpus_text": "سینه خواهم شرحه شرحه از فراق\tتا بگویم شرح درد اشتیاق"
+      },
+      {
+        "id": "daftar1_poem1_beyt004",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر کسی کاو دور ماند از اصل ِ خویش باز جوید روزگار وصل ِ خویش",
+        "corpus_text": "هر كسی كاو دور ماند از اصل ِ خویش\tباز جوید روزگار وصل ِ خویش"
+      },
+      {
+        "id": "daftar1_poem1_beyt005",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 5,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 6,
+        "actual_couplet_number": 5,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "من به هر جمعیتی نالان شدم جفت بَد حالان و خوش حالان شدم",
+        "corpus_text": "من به هر جمعیتی نالان شدم\tجفت بَد حالان و خوش حالان شدم"
+      },
+      {
+        "id": "daftar1_poem1_beyt006",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 6,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 7,
+        "actual_couplet_number": 6,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر کسی از ظنّ خود، شد یار من از درون من نَجَست اسرار من",
+        "corpus_text": "هر كسی از ظنّ خود، شد یار من\tاز درون من نَجَست اسرار من"
+      },
+      {
+        "id": "daftar1_poem1_beyt007",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 7,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 8,
+        "actual_couplet_number": 7,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "سِرّ من از نالۀ من دور نیست لیک چشم و گوش را ان نور نیست",
+        "corpus_text": "سِرّ من از نالۀ من دور نیست\tلیك چشم و گوش را آن نور نیست"
+      },
+      {
+        "id": "daftar1_poem1_beyt008",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تن ز جان و، جان ز تن مستور نیست لیک کس را دیدِ جان دستور نیست",
+        "corpus_text": "تن ز جان و، جان ز تن مستور نیست\tلیك كس را دیدِ جان دستور نیست"
+      },
+      {
+        "id": "daftar1_poem1_beyt009",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "اتش است این بانگِ نای و، نیست، باد هر که این اتش ندارد، نیست باد",
+        "corpus_text": "آتش است این بانگِ نای و، نیست، باد\tهر كه این آتش ندارد، نیست باد"
+      },
+      {
+        "id": "daftar1_poem1_beyt010",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "اتش ِعشق است کاندر نی فتاد جوشش عشق است کاندر می فتاد",
+        "corpus_text": "آتش ِعشق است كاندر نی فتاد\tجوشش عشق است كاندر می   فتاد"
+      },
+      {
+        "id": "daftar1_poem1_beyt011",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نی حریف هر که از یاری بُرید پرده هایش پرده های ما درید",
+        "corpus_text": "نی حریف هر كه از یاری بُرید\tپرده هایش پرده های ما درید"
+      },
+      {
+        "id": "daftar1_poem1_beyt012",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 12,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 13,
+        "actual_couplet_number": 12,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "همچو نی زهری و تریاقی که دید ؟ همچو نی دمساز و مشتاقی که دید ؟",
+        "corpus_text": "همچو نی زهری و تریاقی كه دید ؟\tهمچو نی دمساز و مشتاقی كه دید ؟"
+      },
+      {
+        "id": "daftar1_poem1_beyt013",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 13,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 14,
+        "actual_couplet_number": 13,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نی حدیث راهِ پُر خون میکند قصه های عشق ِ مجنون میکند",
+        "corpus_text": "نی حدیث راهِ پُر خون میكند\tقصه های عشق ِ مجنون میكند"
+      },
+      {
+        "id": "daftar1_poem1_beyt014",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* دو دهان داریم گویا همچو نی یک دهان پنهانست در لبهای وی",
+        "corpus_text": "* دو دهان داریم گویا همچو نی\tیک دهان پنهانست در لبهای وی"
+      },
+      {
+        "id": "daftar1_poem1_beyt015",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 15,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 16,
+        "actual_couplet_number": 15,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* یکدهان نالان شده سوی شما های و هوئی در فکنده در سما",
+        "corpus_text": "* یکدهان نالان شده سوی شما\tهای و هوئی در فکنده در سما"
+      },
+      {
+        "id": "daftar1_poem1_beyt016",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 16,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 17,
+        "actual_couplet_number": 16,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* لیک داند، هر که او را منظر است کاین دهان این سری هم، زان سَر است",
+        "corpus_text": "* لیک داند، هر که او را منظر است\tکاین دهان این سری هم، زآن سَر است"
+      },
+      {
+        "id": "daftar1_poem1_beyt017",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* دمدمه این نای از دمهای اوست های و هوی روح از هیهای اوست",
+        "corpus_text": "* دمدمه این نای از دمهای اوست\tهای و هوی روح از هیهای اوست"
+      },
+      {
+        "id": "daftar1_poem1_beyt018",
+        "claimed_file": "daftar1/1.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar1/1.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "محرم این هوش، جز بی هوش نیست مر زبان را مشتری، جز گوش نیست",
+        "corpus_text": "محرم این هوش، جز بی هوش نیست\tمر زبان را مشتری، جز گوش نیست"
+      },
+      {
+        "id": "daftar1_poem22_beyt017",
+        "claimed_file": "daftar1/22.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar1/22.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ترک دنیا، هر که کرد از زهد خویش پیش اید پیش او دنیا و بیش",
+        "corpus_text": "ترك دنیا، هر كه كرد از زهد خویش\tپیش آید پیش او دنیا و بیش"
+      },
+      {
+        "id": "daftar1_poem23_beyt019",
+        "claimed_file": "daftar1/23.txt",
+        "claimed_beyt": 19,
+        "actual_file": "daftar1/23.txt",
+        "actual_line": 20,
+        "actual_couplet_number": 19,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جان و دل را طاقت این جوش نیست با که گویم؟ در جهان یک گوش نیست",
+        "corpus_text": "جان و دل را طاقت این جوش نیست\tبا كه گویم؟ در جهان یك گوش نیست"
+      },
+      {
+        "id": "daftar1_poem24_beyt016",
+        "claimed_file": "daftar1/24.txt",
+        "claimed_beyt": 16,
+        "actual_file": "daftar1/24.txt",
+        "actual_line": 17,
+        "actual_couplet_number": 16,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* زرّ و نقره چیست تا مفتون شوی؟ چیست صورت تا چنین مجنون شوی ؟",
+        "corpus_text": "* زرّ و نقره چیست تا مفتون شوی؟\tچیست صورت تا چنین مجنون شوی ؟"
+      },
+      {
+        "id": "daftar1_poem29_beyt047",
+        "claimed_file": "daftar1/29.txt",
+        "claimed_beyt": 47,
+        "actual_file": "daftar1/29.txt",
+        "actual_line": 48,
+        "actual_couplet_number": 47,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کافران، چون جنس سجّین امدند سجن دنیا را، خوش ایین امدند",
+        "corpus_text": "كافران، چون جنس سجّین آمدند\tسجن دنیا را، خوش آیین آمدند"
+      },
+      {
+        "id": "daftar1_poem34_beyt001",
+        "claimed_file": "daftar1/34.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar1/34.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "شرح این را گفتمی من از مری لیک ترسم، تا نلغزد خاطری",
+        "corpus_text": "شرح این را گفتمی من از مری\tلیك ترسم، تا نلغزد خاطری"
+      },
+      {
+        "id": "daftar1_poem64_beyt048",
+        "claimed_file": "daftar1/64.txt",
+        "claimed_beyt": 48,
+        "actual_file": "daftar1/64.txt",
+        "actual_line": 49,
+        "actual_couplet_number": 48,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* وصف او، از شرح مستغنی بود رو حکایت کن، که بیگه میشود",
+        "corpus_text": "* وصف او، از شرح مستغنی بود\tرو حکایت کن، که بیگه میشود"
+      },
+      {
+        "id": "daftar1_poem6_beyt012",
+        "claimed_file": "daftar1/6.txt",
+        "claimed_beyt": 12,
+        "actual_file": "daftar1/6.txt",
+        "actual_line": 13,
+        "actual_couplet_number": 12,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر چه گویم عشق را شرح و بیان چون به عشق ایم خجل گردم از ان",
+        "corpus_text": "هر چه گویم عشق را شرح و بیان\tچون به عشق آیم خجل گردم از آن"
+      },
+      {
+        "id": "daftar1_poem72_beyt038",
+        "claimed_file": "daftar1/72.txt",
+        "claimed_beyt": 38,
+        "actual_file": "daftar1/72.txt",
+        "actual_line": 39,
+        "actual_couplet_number": 38,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* زندگانی اشتی دشمنان مرگ وارفتن به اصل خویش دان",
+        "corpus_text": "* زندگانی آشتی دشمنان\tمرگ وارفتن به اصل خویش دان"
+      },
+      {
+        "id": "daftar1_poem77_beyt003",
+        "claimed_file": "daftar1/77.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar1/77.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "دوزخ است این نفس و، دوزخ اژدهاست کاو به دریاها نگردد کم ّ و کاست",
+        "corpus_text": "دوزخ است این نفس و، دوزخ اژدهاست\tكاو به دریاها نگردد كم ّ و كاست"
+      },
+      {
+        "id": "daftar1_poem81_beyt021",
+        "claimed_file": "daftar1/81.txt",
+        "claimed_beyt": 21,
+        "actual_file": "daftar1/81.txt",
+        "actual_line": 22,
+        "actual_couplet_number": 21,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "این معیت با حق است و جبر نیست این تجلی مه است، این ابر نیست",
+        "corpus_text": "این معیت با حق است و جبر نیست\tاین تجلی مه است، این ابر نیست"
+      },
+      {
+        "id": "daftar1_poem92_beyt004",
+        "claimed_file": "daftar1/92.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar1/92.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گفت نی من خود پشیمانم از ان دست خود خایان و انگشتان گزان",
+        "corpus_text": "گفت نی من خود پشیمانم از آن\tدست خود خایان و انگشتان گزان"
+      },
+      {
+        "id": "daftar1_poem94_beyt036",
+        "claimed_file": "daftar1/94.txt",
+        "claimed_beyt": 36,
+        "actual_file": "daftar1/94.txt",
+        "actual_line": 37,
+        "actual_couplet_number": 34,
+        "offset": -2,
+        "method": "exact",
+        "stored_text": "دِه زکات روی خوب ای خوب رو شرح جان شرحه شرحه باز گو",
+        "corpus_text": "دِه زكات روی خوب ای خوب رو\tشرح جان شرحه شرحه باز گو"
+      },
+      {
+        "id": "daftar2_poem100_beyt022",
+        "claimed_file": "daftar2/100.txt",
+        "claimed_beyt": 22,
+        "actual_file": "daftar2/100.txt",
+        "actual_line": 23,
+        "actual_couplet_number": 22,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* ماهی دیگر بر امد در زمان سوزن او را گرفته در دهان",
+        "corpus_text": "* ماهی دیگر بر آمد در زمان\tسوزن او را گرفته در دهان"
+      },
+      {
+        "id": "daftar2_poem101_beyt013",
+        "claimed_file": "daftar2/101.txt",
+        "claimed_beyt": 13,
+        "actual_file": "daftar2/101.txt",
+        "actual_line": 14,
+        "actual_couplet_number": 13,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "پس فلک قشر است و، نور روح مغز این پدید است ان خفی، زین رو ملغز",
+        "corpus_text": "پس فلك قشر است و، نور روح مغز\tاین پدید است آن خفی، زین رو ملغز"
+      },
+      {
+        "id": "daftar2_poem105_beyt019",
+        "claimed_file": "daftar2/105.txt",
+        "claimed_beyt": 19,
+        "actual_file": "daftar2/105.txt",
+        "actual_line": 20,
+        "actual_couplet_number": 19,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "که مرا رنجی است مضطر گشته ام من ز رنج از مخمصه بگذشته ام",
+        "corpus_text": "كه مرا رنجی است مضطر گشته ام\tمن ز رنج از مخمصه بگذشته ام"
+      },
+      {
+        "id": "daftar2_poem108_beyt010",
+        "claimed_file": "daftar2/108.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar2/108.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "صد هزاران ماهی از دریای ژرف در دهان هر یکی دُرّی شگرف",
+        "corpus_text": "صد هزاران ماهی از دریای ژرف\tدر دهان هر یكی دُرّی شگرف"
+      },
+      {
+        "id": "daftar2_poem108_beyt011",
+        "claimed_file": "daftar2/108.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar2/108.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "صد هزاران ماهی از دریای پُر در دهان هر یکی دُرّی، چه دُر",
+        "corpus_text": "صد هزاران ماهی از دریای پُر \tدر دهان هر یكی دُرّی، چه دُر"
+      },
+      {
+        "id": "daftar2_poem110_beyt032",
+        "claimed_file": "daftar2/110.txt",
+        "claimed_beyt": 32,
+        "actual_file": "daftar2/110.txt",
+        "actual_line": 33,
+        "actual_couplet_number": 32,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زانکه من ز اندیشه ها بگذشته ام خارج اندیشه پویان گشته ام",
+        "corpus_text": "زانكه من ز اندیشه ها بگذشته ام\tخارج اندیشه پویان گشته ام"
+      },
+      {
+        "id": "daftar2_poem114_beyt002",
+        "claimed_file": "daftar2/114.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar2/114.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ماجرای شمع با پروانه، تو بشنو و معنی گزین ز افسانه، تو",
+        "corpus_text": "ماجرای شمع با پروانه، تو\tبشنو و معنی گزین ز افسانه، تو"
+      },
+      {
+        "id": "daftar2_poem23_beyt020",
+        "claimed_file": "daftar2/23.txt",
+        "claimed_beyt": 20,
+        "actual_file": "daftar2/23.txt",
+        "actual_line": 21,
+        "actual_couplet_number": 20,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر کسی گر عیب خود دیدی ز پیش کی بُدی فارغ وی از اصلاح خویش",
+        "corpus_text": "هر كسی گر عیب خود دیدی ز پیش\tكی بُدی فارغ وی از اصلاح خویش"
+      },
+      {
+        "id": "daftar2_poem25_beyt014",
+        "claimed_file": "daftar2/25.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar2/25.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گفت: دانستم تو را از وی، بدان از تو جان گندست و از یارت دهان",
+        "corpus_text": "گفت: دانستم تو را از وی، بدان\tاز تو جان گندست و از یارت دهان"
+      },
+      {
+        "id": "daftar2_poem27_beyt033",
+        "claimed_file": "daftar2/27.txt",
+        "claimed_beyt": 33,
+        "actual_file": "daftar2/27.txt",
+        "actual_line": 34,
+        "actual_couplet_number": 33,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ای خنک جغدی که در پرواز من فهم کرد از نیک بختی، راز من",
+        "corpus_text": "ای خنك جغدی كه در پرواز من\tفهم كرد از نیك بختی، راز من"
+      },
+      {
+        "id": "daftar2_poem27_beyt056",
+        "claimed_file": "daftar2/27.txt",
+        "claimed_beyt": 56,
+        "actual_file": "daftar2/27.txt",
+        "actual_line": 57,
+        "actual_couplet_number": 56,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "پس ز جان جان، چو حامل گشت جان از چنین جانی شود حامل جهان",
+        "corpus_text": "پس ز جان جان، چو حامل گشت جان\tاز چنین جانی شود حامل جهان"
+      },
+      {
+        "id": "daftar2_poem27_beyt058",
+        "claimed_file": "daftar2/27.txt",
+        "claimed_beyt": 58,
+        "actual_file": "daftar2/27.txt",
+        "actual_line": 59,
+        "actual_couplet_number": 58,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تا قیامت گر بگویم بشمرم من ز شرح این قیامت قاصرم",
+        "corpus_text": "تا قیامت گر بگویم بشمرم\tمن ز شرح این قیامت قاصرم"
+      },
+      {
+        "id": "daftar2_poem27_beyt059",
+        "claimed_file": "daftar2/27.txt",
+        "claimed_beyt": 59,
+        "actual_file": "daftar2/27.txt",
+        "actual_line": 60,
+        "actual_couplet_number": 59,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* تا قیامت این قیامت را اگر شرح گویم قاصر ایم ای پسر",
+        "corpus_text": "* تا قیامت این قیامت را اگر\tشرح گویم قاصر آیم ای پسر"
+      },
+      {
+        "id": "daftar2_poem30_beyt061",
+        "claimed_file": "daftar2/30.txt",
+        "claimed_beyt": 61,
+        "actual_file": "daftar2/30.txt",
+        "actual_line": 62,
+        "actual_couplet_number": 61,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر کجا هست، او حکیم است، اوستاد بانگ او، زین کوه دل، خالی مباد",
+        "corpus_text": "هر كجا هست، او حكیم است، اوستاد\tبانگ او، زین كوه دل، خالی مباد"
+      },
+      {
+        "id": "daftar2_poem31_beyt011",
+        "claimed_file": "daftar2/31.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar2/31.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جان من کوره ست و، با اتش خوش است کوره را این بس، که خانۀ اتش است",
+        "corpus_text": "جان من كوره ست و، با آتش خوش است\tكوره را این بس، كه خانۀ آتش است"
+      },
+      {
+        "id": "daftar2_poem42_beyt020",
+        "claimed_file": "daftar2/42.txt",
+        "claimed_beyt": 20,
+        "actual_file": "daftar2/42.txt",
+        "actual_line": 21,
+        "actual_couplet_number": 20,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "من ز سدرۀ منتهی بگذشته ام صد هزاران ساله زانسو رفته ام",
+        "corpus_text": "من ز سدرۀ منتهی بگذشته ام\tصد هزاران ساله زآنسو رفته ام"
+      },
+      {
+        "id": "daftar2_poem51_beyt003",
+        "claimed_file": "daftar2/51.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar2/51.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "چون شدم نزدیک، من حیران و دنگ خود بدیدم هر دوان بودند لنگ",
+        "corpus_text": "چون شدم نزدیك، من حیران و دنگ\tخود بدیدم هر دوان بودند لنگ"
+      },
+      {
+        "id": "daftar2_poem51_beyt009",
+        "claimed_file": "daftar2/51.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar2/51.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ان یکی پران شده در لا مکان وین یکی در کاهدان همچون سگان",
+        "corpus_text": "آن یكی پران شده در لا مكان\tوین یكی در كاهدان همچون سگان"
+      },
+      {
+        "id": "daftar2_poem55_beyt053",
+        "claimed_file": "daftar2/55.txt",
+        "claimed_beyt": 53,
+        "actual_file": "daftar2/55.txt",
+        "actual_line": 54,
+        "actual_couplet_number": 53,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* هر که تنها ماند از یاران خَود اینچنین اید مر او را جمله بَد",
+        "corpus_text": "* هر که تنها ماند از یاران خَود\tاینچنین آید مر او را جمله بَد"
+      },
+      {
+        "id": "daftar2_poem62_beyt029",
+        "claimed_file": "daftar2/62.txt",
+        "claimed_beyt": 29,
+        "actual_file": "daftar2/62.txt",
+        "actual_line": 30,
+        "actual_couplet_number": 29,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کالۀ حکمت، که گم کردۀ دل است پیش اهل دل یقین ان حاصل است",
+        "corpus_text": "كالۀ حكمت، كه گم كردۀ دل است\tپیش اهل دل یقین آن حاصل است"
+      },
+      {
+        "id": "daftar2_poem63_beyt008",
+        "claimed_file": "daftar2/63.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar2/63.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "اه از درد و غم و بیدادی است هوی هوی می خوران از شادی است",
+        "corpus_text": "آه از درد و غم و بیدادی است\tهوی هوی می خوران از شادی است"
+      },
+      {
+        "id": "daftar2_poem65_beyt010",
+        "claimed_file": "daftar2/65.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar2/65.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "پُر گنه باب گشایش میزند غرقه دست اندر حشایش میزند",
+        "corpus_text": "پُر گنه باب گشایش میزند\tغرقه دست اندر حشایش میزند"
+      },
+      {
+        "id": "daftar2_poem67_beyt052",
+        "claimed_file": "daftar2/67.txt",
+        "claimed_beyt": 52,
+        "actual_file": "daftar2/67.txt",
+        "actual_line": 53,
+        "actual_couplet_number": 52,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ور تو گویی هم بدیها از وی است لیک ان نقصان فضل او کی است؟",
+        "corpus_text": "ور تو گویی هم بدیها از وی است\tلیك آن نقصان فضل او كی است؟"
+      },
+      {
+        "id": "daftar2_poem6_beyt024",
+        "claimed_file": "daftar2/6.txt",
+        "claimed_beyt": 24,
+        "actual_file": "daftar2/6.txt",
+        "actual_line": 25,
+        "actual_couplet_number": 24,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "یک زمان بگذار ای همره ملال تا بگویم وصف خالی زان جمال",
+        "corpus_text": "یك زمان بگذار ای همره ملال\tتا بگویم وصف خالی زآن جمال"
+      },
+      {
+        "id": "daftar2_poem71_beyt018",
+        "claimed_file": "daftar2/71.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar2/71.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "میدهد جان را فراقش گوشمال تا بداند قدر ایام وصال",
+        "corpus_text": "میدهد جان را فراقش گوشمال\tتا بداند قدر ایام وصال"
+      },
+      {
+        "id": "daftar2_poem72_beyt010",
+        "claimed_file": "daftar2/72.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar2/72.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "قوم نوح از مکر تو در نوحه اند دل کباب و سینه شرحه شرحه اند",
+        "corpus_text": "قوم نوح از مكر تو در نوحه اند\tدل كباب و سینه شرحه شرحه اند"
+      },
+      {
+        "id": "daftar2_poem90_beyt018",
+        "claimed_file": "daftar2/90.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar2/90.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بوی برد از جدّ و گرمیهای او که گزافه نیست این هیهای او",
+        "corpus_text": "بوی برد از جدّ و گرمیهای او\tكه گزافه نیست این هیهای او"
+      },
+      {
+        "id": "daftar2_poem95_beyt016",
+        "claimed_file": "daftar2/95.txt",
+        "claimed_beyt": 16,
+        "actual_file": "daftar2/95.txt",
+        "actual_line": 17,
+        "actual_couplet_number": 16,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بر نتابد دو سخن، زان هی کند تاب یک جرعه ندارد، قی کند",
+        "corpus_text": "بر نتابد دو سخن، زان هی كند\tتاب یك جرعه ندارد، قی كند"
+      },
+      {
+        "id": "daftar2_poem9_beyt040",
+        "claimed_file": "daftar2/9.txt",
+        "claimed_beyt": 40,
+        "actual_file": "daftar2/9.txt",
+        "actual_line": 41,
+        "actual_couplet_number": 40,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* تو رهائی جو ز ناجنسان بجد صحبت ناجنس گور است و لحد",
+        "corpus_text": "* تو رهائی جو ز ناجنسان بجد\tصحبت ناجنس گور است و لحد"
+      },
+      {
+        "id": "daftar3_poem110_beyt008",
+        "claimed_file": "daftar3/110.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar3/110.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "مرد و زن بر نالۀ من واقف اند کودکان این ماجرا را واصف اند",
+        "corpus_text": "مرد و زن بر نالۀ من واقف اند\tكودكان این ماجرا را واصف اند"
+      },
+      {
+        "id": "daftar3_poem11_beyt040",
+        "claimed_file": "daftar3/11.txt",
+        "claimed_beyt": 40,
+        "actual_file": "daftar3/11.txt",
+        "actual_line": 41,
+        "actual_couplet_number": 40,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زین شکنجه و امتحان، ان مبتلا میکند از تو شکایت با خدا",
+        "corpus_text": "زین شكنجه و امتحان، آن مبتلا\tمیكند از تو شكایت با خدا"
+      },
+      {
+        "id": "daftar3_poem11_beyt048",
+        "claimed_file": "daftar3/11.txt",
+        "claimed_beyt": 48,
+        "actual_file": "daftar3/11.txt",
+        "actual_line": 49,
+        "actual_couplet_number": 48,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "حال او این است، کاو خود زانسو است چون بود بی تو؟ کسی کان ِ تو است",
+        "corpus_text": "حال او این است، كاو خود زآنسو است\tچون بود بی تو؟ كسی كان ِ تو است"
+      },
+      {
+        "id": "daftar3_poem121_beyt048",
+        "claimed_file": "daftar3/121.txt",
+        "claimed_beyt": 48,
+        "actual_file": "daftar3/121.txt",
+        "actual_line": 49,
+        "actual_couplet_number": 48,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "از صیادی بشنود اواز طیر مرغ ِ ابله میکند ان سوی سیر",
+        "corpus_text": "از صیادی بشنود آواز طیر\tمرغ ِ ابله میكند آن سوی سیر"
+      },
+      {
+        "id": "daftar3_poem121_beyt051",
+        "claimed_file": "daftar3/121.txt",
+        "claimed_beyt": 51,
+        "actual_file": "daftar3/121.txt",
+        "actual_line": 52,
+        "actual_couplet_number": 51,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "این چنین کس، گر ذکیّ مطلق است چونش این تمییز نبود، احمق است",
+        "corpus_text": "این چنین كس، گر ذكیّ مطلق است\tچونش این تمییز نبود، احمق است"
+      },
+      {
+        "id": "daftar3_poem128_beyt004",
+        "claimed_file": "daftar3/128.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar3/128.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کو هما؟ کو پشه؟ کو گِل؟ کو خدا ؟ ز افتاب چرخ چه بود ذره را ؟",
+        "corpus_text": "كو هما؟ كو پشه؟ كو گِل؟ كو خدا ؟\tز آفتاب چرخ چه بود ذره را ؟"
+      },
+      {
+        "id": "daftar3_poem130_beyt009",
+        "claimed_file": "daftar3/130.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar3/130.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* ای بسا دولت که اید گاه گاه پیش بی دولت، بگردد او ز راه",
+        "corpus_text": "* ای بسا دولت كه آید گاه گاه\tپیش بی دولت، بگردد او ز راه"
+      },
+      {
+        "id": "daftar3_poem138_beyt011",
+        "claimed_file": "daftar3/138.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar3/138.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کی تواند اسمان دردی گزید؟ کی تواند اب و گل صفوت خرید؟",
+        "corpus_text": "كی تواند آسمان دردی گزید؟\tكی تواند آب و گل صفوت خرید؟"
+      },
+      {
+        "id": "daftar3_poem176_beyt001",
+        "claimed_file": "daftar3/176.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar3/176.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "غفلت از تن بود، چون تن روح شد بیند او اسرار را بی هیچ بُد",
+        "corpus_text": "غفلت از تن بود، چون تن روح شد\tبیند او اسرار را بی هیچ بُد"
+      },
+      {
+        "id": "daftar3_poem177_beyt004",
+        "claimed_file": "daftar3/177.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar3/177.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "عقل از جان گشت با ادراک و فر روح، او را کی شود زیر نظر؟",
+        "corpus_text": "عقل از جان گشت با ادراك و فر\tروح، او را كی شود زیر نظر؟"
+      },
+      {
+        "id": "daftar3_poem192_beyt019",
+        "claimed_file": "daftar3/192.txt",
+        "claimed_beyt": 19,
+        "actual_file": "daftar3/192.txt",
+        "actual_line": 20,
+        "actual_couplet_number": 19,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "مردم از حیوانی و ادم شدم پس چه ترسم؟ کی ز مُردن کم شدم؟",
+        "corpus_text": "مردم از حیوانی و آدم شدم\tپس چه ترسم؟ كی ز مُردن كم شدم؟"
+      },
+      {
+        "id": "daftar3_poem198_beyt030",
+        "claimed_file": "daftar3/198.txt",
+        "claimed_beyt": 30,
+        "actual_file": "daftar3/198.txt",
+        "actual_line": 31,
+        "actual_couplet_number": 30,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جستن مهلت، دوا و چاره ها که زنی بر خرقۀ تن پاره ها",
+        "corpus_text": "جستن مهلت، دوا و چاره ها\tكه زنی بر خرقۀ تن پاره ها"
+      },
+      {
+        "id": "daftar3_poem19_beyt018",
+        "claimed_file": "daftar3/19.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar3/19.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "fuzzy(0.980)",
+        "stored_text": "هوش من از غیر حق اگاه نیست در دل مومن بجز الله نیست",
+        "corpus_text": "هوش من از غیر حق آگاه نیست\tدر دل مؤمن بجز الله نیست"
+      },
+      {
+        "id": "daftar3_poem19_beyt076",
+        "claimed_file": "daftar3/19.txt",
+        "claimed_beyt": 76,
+        "actual_file": "daftar3/19.txt",
+        "actual_line": 77,
+        "actual_couplet_number": 76,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "که مرا از خویش هم اگاه نیست در دلم گنجای جز الله نیست",
+        "corpus_text": "كه مرا از خویش هم آگاه نیست\tدر دلم گنجای جز الله نیست"
+      },
+      {
+        "id": "daftar3_poem200_beyt043",
+        "claimed_file": "daftar3/200.txt",
+        "claimed_beyt": 43,
+        "actual_file": "daftar3/200.txt",
+        "actual_line": 44,
+        "actual_couplet_number": 43,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کار سحر این است کاو دم میزند هر نفس قلب حقایق میکند",
+        "corpus_text": "كار سحر این است كاو دم میزند\tهر نفس قلب حقایق میكند"
+      },
+      {
+        "id": "daftar3_poem202_beyt023",
+        "claimed_file": "daftar3/202.txt",
+        "claimed_beyt": 23,
+        "actual_file": "daftar3/202.txt",
+        "actual_line": 24,
+        "actual_couplet_number": 23,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تا به از جان نیست جان باشد عزیز چون به امد نام جان شد چیز ِ لیز",
+        "corpus_text": "تا به از جان نیست جان باشد عزیز\tچون به آمد نام جان شد چیز ِ لیز"
+      },
+      {
+        "id": "daftar3_poem202_beyt044",
+        "claimed_file": "daftar3/202.txt",
+        "claimed_beyt": 44,
+        "actual_file": "daftar3/202.txt",
+        "actual_line": 45,
+        "actual_couplet_number": 44,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "انچه نی را کرد شیرین جان و دل وانچه خاکی یافت زان نقش چگل",
+        "corpus_text": "آنچه نی را كرد شیرین جان و دل\tوآنچه خاكی یافت زآن نقش چگل"
+      },
+      {
+        "id": "daftar3_poem202_beyt062",
+        "claimed_file": "daftar3/202.txt",
+        "claimed_beyt": 62,
+        "actual_file": "daftar3/202.txt",
+        "actual_line": 63,
+        "actual_couplet_number": 62,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر زمان گوید به گوشم بختِ نو: گر تو را غمگین کنم، غمگین مشو",
+        "corpus_text": "هر زمان گوید به گوشم بختِ نو:\tگر تو را غمگین كنم، غمگین مشو"
+      },
+      {
+        "id": "daftar3_poem203_beyt041",
+        "claimed_file": "daftar3/203.txt",
+        "claimed_beyt": 41,
+        "actual_file": "daftar3/203.txt",
+        "actual_line": 42,
+        "actual_couplet_number": 41,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "سگ، شکاری نیست، او را طوق نیست خام و ناجوشیده، جز بی ذوق نیست",
+        "corpus_text": "سگ، شكاری نیست، او را طوق نیست\tخام و ناجوشیده، جز بی ذوق نیست"
+      },
+      {
+        "id": "daftar3_poem205_beyt004",
+        "claimed_file": "daftar3/205.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar3/205.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زین دو جوشش، قوّت حسها شدم روح گشتم، پس تو را استا شدم",
+        "corpus_text": "زین دو جوشش، قوّت حسها شدم\tروح گشتم، پس تو را استا شدم"
+      },
+      {
+        "id": "daftar3_poem24_beyt002",
+        "claimed_file": "daftar3/24.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar3/24.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بنگر اخر در من و در رنگ من یک صنم، چون من ندارد خود شمن",
+        "corpus_text": "بنگر آخر در من و در رنگ من\tیك صنم، چون من ندارد خود شمن"
+      },
+      {
+        "id": "daftar3_poem41_beyt001",
+        "claimed_file": "daftar3/41.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar3/41.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "یک حکایت بشنو از تاریخ گوی تا بری زین راز ِ سرپوشیده، بوی",
+        "corpus_text": "یك حكایت بشنو از تاریخ گوی\tتا بری زین راز ِ سرپوشیده، بوی"
+      },
+      {
+        "id": "daftar3_poem41_beyt057",
+        "claimed_file": "daftar3/41.txt",
+        "claimed_beyt": 57,
+        "actual_file": "daftar3/41.txt",
+        "actual_line": 58,
+        "actual_couplet_number": 57,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "پس چو از تسبیح یادت میدهد ان دلالت همچو گفتن می بود",
+        "corpus_text": "پس چو از تسبیح یادت میدهد\tآن دلالت همچو گفتن می بود"
+      },
+      {
+        "id": "daftar3_poem50_beyt018",
+        "claimed_file": "daftar3/50.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar3/50.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تن بخفته، نور جان در اسمان بهر پیکار تو زه کرده کمان",
+        "corpus_text": "تن بخفته، نور جان در آسمان\tبهر پیكار تو زه كرده كمان"
+      },
+      {
+        "id": "daftar3_poem51_beyt033",
+        "claimed_file": "daftar3/51.txt",
+        "claimed_beyt": 33,
+        "actual_file": "daftar3/51.txt",
+        "actual_line": 34,
+        "actual_couplet_number": 33,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "همچنان بیگانه شکل و اشنا در نبرد ائید پیش پادشا",
+        "corpus_text": "همچنان بیگانه شكل و آشنا\tدر نبرد آئید پیش پادشا"
+      },
+      {
+        "id": "daftar3_poem53_beyt019",
+        "claimed_file": "daftar3/53.txt",
+        "claimed_beyt": 19,
+        "actual_file": "daftar3/53.txt",
+        "actual_line": 20,
+        "actual_couplet_number": 19,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "این سخن هم ناقص است و ابتر است ان سخن که نیست ناقص زان سر است",
+        "corpus_text": "این سخن هم ناقص است و ابتر است\tآن سخن كه نیست ناقص زآن سر است"
+      },
+      {
+        "id": "daftar3_poem66_beyt003",
+        "claimed_file": "daftar3/66.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar3/66.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "خود مرا اگه نکرد از رنگ من قصد دارد تا رهد از ننگ من",
+        "corpus_text": "خود مرا آگه نكرد از رنگ من\tقصد دارد تا رهد از ننگ من"
+      },
+      {
+        "id": "daftar3_poem67_beyt005",
+        "claimed_file": "daftar3/67.txt",
+        "claimed_beyt": 5,
+        "actual_file": "daftar3/67.txt",
+        "actual_line": 6,
+        "actual_couplet_number": 5,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گر بگویم، او خیالی بر زند فعل دارد زن که خلوت میکند",
+        "corpus_text": "گر بگویم، او خیالی بر زند\tفعل دارد زن كه خلوت میكند"
+      },
+      {
+        "id": "daftar3_poem7_beyt026",
+        "claimed_file": "daftar3/7.txt",
+        "claimed_beyt": 26,
+        "actual_file": "daftar3/7.txt",
+        "actual_line": 27,
+        "actual_couplet_number": 26,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ای بسا سگ پوست، کاو را نام نیست لیک اندر پرده، بی ان جام نیست",
+        "corpus_text": "ای بسا سگ پوست، كاو را نام نیست\tلیك اندر پرده، بی آن جام نیست"
+      },
+      {
+        "id": "daftar3_poem7_beyt046",
+        "claimed_file": "daftar3/7.txt",
+        "claimed_beyt": 46,
+        "actual_file": "daftar3/7.txt",
+        "actual_line": 47,
+        "actual_couplet_number": 46,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ویسه و معشوق تو، هم ذات توست وین برونیها، همه افات توست",
+        "corpus_text": "ویسه و معشوق تو، هم ذات توست\tوین برونیها، همه آفات توست"
+      },
+      {
+        "id": "daftar3_poem9_beyt003",
+        "claimed_file": "daftar3/9.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar3/9.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "از صدا ان کوه خود اگاه نیست سوی معنی هوش ِ ُکه را، راه نیست",
+        "corpus_text": "از صدا آن كوه خود آگاه نیست\tسوی معنی هوش ِ ُكه را، راه نیست"
+      },
+      {
+        "id": "daftar4_poem10_beyt015",
+        "claimed_file": "daftar4/10.txt",
+        "claimed_beyt": 15,
+        "actual_file": "daftar4/10.txt",
+        "actual_line": 16,
+        "actual_couplet_number": 15,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "عاشقان از درد ز ان نالیده اند که نظر تا جایگه مالیده اند",
+        "corpus_text": "عاشقان از درد ز آن نالیده اند\tكه نظر تا جایگه مالیده اند"
+      },
+      {
+        "id": "daftar4_poem123_beyt010",
+        "claimed_file": "daftar4/123.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar4/123.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "من یکی از جمع هنگامه شدم اطلاع از حال ایشان بستدم",
+        "corpus_text": "من یکی از جمع هنگامه شدم\tاطلاع از حال ایشان بستدم"
+      },
+      {
+        "id": "daftar4_poem126_beyt036",
+        "claimed_file": "daftar4/126.txt",
+        "claimed_beyt": 36,
+        "actual_file": "daftar4/126.txt",
+        "actual_line": 37,
+        "actual_couplet_number": 36,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زان نیامد یک عبارت در جهان بس نهان است و، نهان است و، نهان",
+        "corpus_text": "زآن نیامد یك عبارت در جهان\tبس نهان است و، نهان است و، نهان"
+      },
+      {
+        "id": "daftar4_poem127_beyt006",
+        "claimed_file": "daftar4/127.txt",
+        "claimed_beyt": 6,
+        "actual_file": "daftar4/127.txt",
+        "actual_line": 7,
+        "actual_couplet_number": 6,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گر چه او محو حق است و بی سر است لیک کار من از ان نازکتر است",
+        "corpus_text": "گر چه او محو حق است و بی سر است\tلیك كار من از آن نازكتر است"
+      },
+      {
+        "id": "daftar4_poem133_beyt010",
+        "claimed_file": "daftar4/133.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar4/133.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گفت: رو، هر کاو غم دین بر گزید باقی غمها خدا از وی بُرید",
+        "corpus_text": "گفت: رو، هر كاو غم دین بر گزید\tباقی غمها خدا از وی بُرید"
+      },
+      {
+        "id": "daftar4_poem140_beyt012",
+        "claimed_file": "daftar4/140.txt",
+        "claimed_beyt": 12,
+        "actual_file": "daftar4/140.txt",
+        "actual_line": 13,
+        "actual_couplet_number": 12,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "برق ِ عقل ما برای گریه است تا بگرید نیستی، در شوق ِ هست",
+        "corpus_text": "برق ِ عقل ما برای گریه است\tتا بگرید نیستی، در شوق ِ هست"
+      },
+      {
+        "id": "daftar4_poem14_beyt016",
+        "claimed_file": "daftar4/14.txt",
+        "claimed_beyt": 16,
+        "actual_file": "daftar4/14.txt",
+        "actual_line": 17,
+        "actual_couplet_number": 16,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* گر خطائی امد از ما در وجود چشم میداریم در غفو ای ودود",
+        "corpus_text": "* گر خطائی آمد از ما در وجود\tچشم میداریم در غفو ای ودود"
+      },
+      {
+        "id": "daftar4_poem15_beyt020",
+        "claimed_file": "daftar4/15.txt",
+        "claimed_beyt": 20,
+        "actual_file": "daftar4/15.txt",
+        "actual_line": 21,
+        "actual_couplet_number": 20,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ای دریغا ره زنان بنشسته اند صد گره زیر زبانم بسته اند",
+        "corpus_text": "ای دریغا ره زنان بنشسته اند\tصد گره زیر زبانم بسته اند"
+      },
+      {
+        "id": "daftar4_poem17_beyt009",
+        "claimed_file": "daftar4/17.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar4/17.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نی که هر مغلوب شه مرحوم بود ؟ نی که المغلوب کالمعدوم بود ؟",
+        "corpus_text": "نی كه هر مغلوب شه مرحوم بود ؟\tنی كه المغلوب كالمعدوم بود ؟"
+      },
+      {
+        "id": "daftar4_poem21_beyt022",
+        "claimed_file": "daftar4/21.txt",
+        "claimed_beyt": 22,
+        "actual_file": "daftar4/21.txt",
+        "actual_line": 23,
+        "actual_couplet_number": 22,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "وای بر وی گر بساید پرده را تیغ اللهی کند دستش جدا",
+        "corpus_text": "وای بر وی گر بساید پرده را\tتیغ اللهی كند دستش جدا"
+      },
+      {
+        "id": "daftar4_poem30_beyt017",
+        "claimed_file": "daftar4/30.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar4/30.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "من در ان بی خود شدم، تا دیرگه چونکه با خویش امدم من از وله",
+        "corpus_text": "من در آن بی خود شدم، تا دیرگه\tچونكه با خویش آمدم من از وله"
+      },
+      {
+        "id": "daftar4_poem34_beyt017",
+        "claimed_file": "daftar4/34.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar4/34.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "چونکه جان ِ جان ِ هر چیزی وی است دشمنی با جان ِ جان اسان کی است ؟",
+        "corpus_text": "چونكه جان ِ جان ِ هر چیزی وی است\tدشمنی با جان ِ جان آسان كی است ؟"
+      },
+      {
+        "id": "daftar4_poem40_beyt001",
+        "claimed_file": "daftar4/40.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar4/40.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "قصۀ راز حلیمه گویمت تا زُداید داستان او غمت",
+        "corpus_text": "قصۀ راز حلیمه گویمت\tتا زُداید داستان او غمت"
+      },
+      {
+        "id": "daftar4_poem42_beyt041",
+        "claimed_file": "daftar4/42.txt",
+        "claimed_beyt": 41,
+        "actual_file": "daftar4/42.txt",
+        "actual_line": 42,
+        "actual_couplet_number": 41,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر که کوشد بهر ما در امتحان پشت زیر پاش ارد اسمان",
+        "corpus_text": "هر كه كوشد بهر ما در امتحان\tپشت زیر پاش آرد آسمان"
+      },
+      {
+        "id": "daftar4_poem53_beyt011",
+        "claimed_file": "daftar4/53.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar4/53.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "عقل جزوی، عقل ِ استخراج نیست جز پذیرای فن و، محتاج نیست",
+        "corpus_text": "عقل جزوی، عقل ِ استخراج نیست\tجز پذیرای فن و، محتاج نیست"
+      },
+      {
+        "id": "daftar4_poem5_beyt011",
+        "claimed_file": "daftar4/5.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar4/5.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جنبش باد نفس کاندر لب است تابع تصریف جان و قالب است",
+        "corpus_text": "جنبش باد نفس كاندر لب است\tتابع تصریف جان و قالب است"
+      },
+      {
+        "id": "daftar4_poem5_beyt037",
+        "claimed_file": "daftar4/5.txt",
+        "claimed_beyt": 37,
+        "actual_file": "daftar4/5.txt",
+        "actual_line": 38,
+        "actual_couplet_number": 37,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تن به جان جنبد، نمی بینی تو جان لیک از جنبیدن ِ تن، جان بدان",
+        "corpus_text": "تن به جان جنبد، نمی بینی تو جان\tلیك از جنبیدن ِ تن، جان بدان"
+      },
+      {
+        "id": "daftar4_poem67_beyt014",
+        "claimed_file": "daftar4/67.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar4/67.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بانگ و صیتی جو، که ان خامل نشد تاب خورشیدی، که ان افل نشد",
+        "corpus_text": "بانگ و صیتی جو، كه آن خامل نشد\tتاب خورشیدی، كه آن آفل نشد"
+      },
+      {
+        "id": "daftar4_poem71_beyt008",
+        "claimed_file": "daftar4/71.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar4/71.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گر زبانت مدح ان شه می تند هفت اندامت شکایت میکند",
+        "corpus_text": "گر زبانت مدح آن شه می تند\tهفت اندامت شكایت میكند"
+      },
+      {
+        "id": "daftar4_poem84_beyt017",
+        "claimed_file": "daftar4/84.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar4/84.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر کجا باشد ریاضت باره ای از لگدهایش نباشد چاره ای",
+        "corpus_text": "هر كجا باشد ریاضت باره ای\tاز لگدهایش نباشد چاره ای"
+      },
+      {
+        "id": "daftar4_poem84_beyt032",
+        "claimed_file": "daftar4/84.txt",
+        "claimed_beyt": 32,
+        "actual_file": "daftar4/84.txt",
+        "actual_line": 33,
+        "actual_couplet_number": 32,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "صد هزاران چشم را ان راه نیست هیچ چشمی از سماع اگاه نیست",
+        "corpus_text": "صد هزاران چشم را آن راه نیست\tهیچ چشمی از سماع آگاه نیست"
+      },
+      {
+        "id": "daftar4_poem86_beyt019",
+        "claimed_file": "daftar4/86.txt",
+        "claimed_beyt": 19,
+        "actual_file": "daftar4/86.txt",
+        "actual_line": 20,
+        "actual_couplet_number": 19,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زان زنان مصر جامی خورده اند دستها را شرحه شرحه کرده اند",
+        "corpus_text": "زآن زنان مصر جامی خورده اند\tدستها را شرحه شرحه كرده اند"
+      },
+      {
+        "id": "daftar5_poem100_beyt002",
+        "claimed_file": "daftar5/100.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar5/100.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر که جوید پادشاهی و ظفر کم نیاید لقمۀ نان، ای پسر",
+        "corpus_text": "هر كه جوید پادشاهی و ظفر\tكم نیاید لقمۀ نان، ای پسر"
+      },
+      {
+        "id": "daftar5_poem110_beyt009",
+        "claimed_file": "daftar5/110.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar5/110.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "موسی جان سینه را سینا کند طوطیان ِ کور را بینا کند",
+        "corpus_text": "موسی جان سینه را سینا كند\tطوطیان ِ كور را بینا كند"
+      },
+      {
+        "id": "daftar5_poem116_beyt003",
+        "claimed_file": "daftar5/116.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar5/116.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "از خیال ِ زشتِ خود منگر به من بر مُحبّان، از چه داری سوء ظن ؟",
+        "corpus_text": "از خیال ِ زشتِ خود منگر به من\tبر مُحبّان، از چه داری سوء ظن ؟"
+      },
+      {
+        "id": "daftar5_poem116_beyt027",
+        "claimed_file": "daftar5/116.txt",
+        "claimed_beyt": 27,
+        "actual_file": "daftar5/116.txt",
+        "actual_line": 28,
+        "actual_couplet_number": 27,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بی من و مائی همی جویم به جان تا شوم من گوی ان خوش صولجان",
+        "corpus_text": "بی من و مائی  همی جویم به جان\tتا شوم من گوی آن خوش صولجان"
+      },
+      {
+        "id": "daftar5_poem129_beyt001",
+        "claimed_file": "daftar5/129.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar5/129.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "یک جزیره هست سبز اندر جهان اندر او گاوی است تنها، خوش دهان",
+        "corpus_text": "یك جزیره هست سبز اندر جهان\tاندر او گاوی است  تنها، خوش دهان"
+      },
+      {
+        "id": "daftar5_poem136_beyt010",
+        "claimed_file": "daftar5/136.txt",
+        "claimed_beyt": 10,
+        "actual_file": "daftar5/136.txt",
+        "actual_line": 11,
+        "actual_couplet_number": 10,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "که مرا صد ارزو و شهوت است دستِ من بسته ز بیم و هیبت است",
+        "corpus_text": "كه مرا صد آرزو و شهوت است\tدستِ من بسته ز بیم و هیبت است"
+      },
+      {
+        "id": "daftar5_poem156_beyt001",
+        "claimed_file": "daftar5/156.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar5/156.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ان شفیعان از دم ِ هیهای او چند بوسیدند دست و پای او",
+        "corpus_text": "آن شفیعان از دم ِ هیهای او\tچند بوسیدند دست و پای او"
+      },
+      {
+        "id": "daftar5_poem156_beyt008",
+        "claimed_file": "daftar5/156.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar5/156.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "باده کاندر خم همی جوشد نهان ز اشتیاق روی تو جوشد چنان",
+        "corpus_text": "باده كاندر خم همی جوشد نهان\tز اشتیاق روی تو جوشد چنان"
+      },
+      {
+        "id": "daftar5_poem162_beyt003",
+        "claimed_file": "daftar5/162.txt",
+        "claimed_beyt": 3,
+        "actual_file": "daftar5/162.txt",
+        "actual_line": 4,
+        "actual_couplet_number": 3,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "فکر ِ غم گر راهِ شادی میزند کارسازیهای شادی میکند",
+        "corpus_text": "فكر ِ غم  گر راهِ شادی میزند\tكارسازیهای شادی میكند"
+      },
+      {
+        "id": "daftar5_poem166_beyt009",
+        "claimed_file": "daftar5/166.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar5/166.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "زیر دست و پای اسبان در غزا صد فنا کان غرقه گشته در فنا",
+        "corpus_text": "زیر دست و پای اسبان در غزا\tصد فنا كان غرقه گشته در فنا"
+      },
+      {
+        "id": "daftar5_poem183_beyt008",
+        "claimed_file": "daftar5/183.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar5/183.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر که پایندان وی شد وصل ِ یار او چه ترسد از شکستِ کارزار ؟",
+        "corpus_text": "هر كه پایندان وی شد وصل ِ یار\tاو چه ترسد از شكستِ كارزار ؟"
+      },
+      {
+        "id": "daftar5_poem187_beyt032",
+        "claimed_file": "daftar5/187.txt",
+        "claimed_beyt": 32,
+        "actual_file": "daftar5/187.txt",
+        "actual_line": 33,
+        "actual_couplet_number": 32,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تا که از تن تار ِ وصلت بُگسلند پیش تو ایند، کز تو مُقبلند",
+        "corpus_text": "تا كه از تن  تار ِ وصلت بُگسلند\tپیش تو آیند، كز تو مُقبلند"
+      },
+      {
+        "id": "daftar5_poem35_beyt037",
+        "claimed_file": "daftar5/35.txt",
+        "claimed_beyt": 37,
+        "actual_file": "daftar5/35.txt",
+        "actual_line": 38,
+        "actual_couplet_number": 37,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* گشته ریزان قطره قطره از سما گفته امد شرح ان در ماجرا",
+        "corpus_text": "* گشته ریزان قطره قطره از سما\tگفته آمد شرح آن در ماجرا"
+      },
+      {
+        "id": "daftar5_poem41_beyt065",
+        "claimed_file": "daftar5/41.txt",
+        "claimed_beyt": 65,
+        "actual_file": "daftar5/41.txt",
+        "actual_line": 66,
+        "actual_couplet_number": 65,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "از هوا رانی، دماغت فاسد است مشک و عنبر پیش ِ مغزت کاسد است",
+        "corpus_text": "از هوا رانی، دماغت فاسد است\tمشك و عنبر پیش ِ مغزت كاسد است"
+      },
+      {
+        "id": "daftar5_poem46_beyt031",
+        "claimed_file": "daftar5/46.txt",
+        "claimed_beyt": 31,
+        "actual_file": "daftar5/46.txt",
+        "actual_line": 32,
+        "actual_couplet_number": 31,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "جرعه بر خاکِ وفا انکس که ریخت کی تواند صیدِ دولت زو گریخت ؟",
+        "corpus_text": "جرعه بر خاكِ وفا آنكس كه ریخت\tكی تواند صیدِ دولت زو گریخت ؟"
+      },
+      {
+        "id": "daftar5_poem48_beyt018",
+        "claimed_file": "daftar5/48.txt",
+        "claimed_beyt": 18,
+        "actual_file": "daftar5/48.txt",
+        "actual_line": 19,
+        "actual_couplet_number": 18,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کاندرون سینه شرحت داده ایم شرح اندر سینه ات بنهاده ایم",
+        "corpus_text": "كاندرون سینه شرحت داده ایم\tشرح  اندر سینه ات بنهاده ایم"
+      },
+      {
+        "id": "daftar5_poem57_beyt001",
+        "claimed_file": "daftar5/57.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar5/57.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "ان یکی عاشق به پیش یار ِ خود میشمرد از خدمت و از کار ِ خود",
+        "corpus_text": "آن یكی عاشق به پیش یار ِ خود\tمیشمرد از خدمت و از كار ِ خود"
+      },
+      {
+        "id": "daftar5_poem57_beyt030",
+        "claimed_file": "daftar5/57.txt",
+        "claimed_beyt": 30,
+        "actual_file": "daftar5/57.txt",
+        "actual_line": 31,
+        "actual_couplet_number": 30,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نی ز گلخنها بر او ننگی بماند نی ز گلشنها بر او رنگی بماند",
+        "corpus_text": "نی ز گلخنها بر او ننگی بماند\tنی ز گلشنها بر او رنگی بماند"
+      },
+      {
+        "id": "daftar5_poem70_beyt031",
+        "claimed_file": "daftar5/70.txt",
+        "claimed_beyt": 31,
+        "actual_file": "daftar5/70.txt",
+        "actual_line": 32,
+        "actual_couplet_number": 31,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گوش ِ من از غیر گفتِ او کر است او مرا از جان ِ من شیرین تر است",
+        "corpus_text": "گوش ِ من از غیر گفتِ او كر  است\tاو مرا از جان ِ من شیرین تر است"
+      },
+      {
+        "id": "daftar5_poem86_beyt004",
+        "claimed_file": "daftar5/86.txt",
+        "claimed_beyt": 4,
+        "actual_file": "daftar5/86.txt",
+        "actual_line": 5,
+        "actual_couplet_number": 4,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "بحر ِ بی قعر است، تنها علم نیست کوه و صد کوه است، تنها حلم نیست",
+        "corpus_text": "بحر ِ بی قعر است، تنها علم نیست\tكوه و صد كوه است، تنها حلم نیست"
+      },
+      {
+        "id": "daftar5_poem93_beyt008",
+        "claimed_file": "daftar5/93.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar5/93.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "چونکه جانش وارهید از ننگِ تن رفت شادان پیش اصل ِ خویشتن",
+        "corpus_text": "چونكه جانش وارهید از ننگِ تن\tرفت شادان پیش اصل ِ خویشتن"
+      },
+      {
+        "id": "daftar6_poem100_beyt050",
+        "claimed_file": "daftar6/100.txt",
+        "claimed_beyt": 50,
+        "actual_file": "daftar6/100.txt",
+        "actual_line": 51,
+        "actual_couplet_number": 50,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "چرخ ان چرخ است، اگر مهتاب نیست جو هم ان جویست، اب ان اب نیست",
+        "corpus_text": "چرخ  آن چرخ است، اگر مهتاب نیست\tجو هم آن جویست، آب  آن آب نیست"
+      },
+      {
+        "id": "daftar6_poem102_beyt027",
+        "claimed_file": "daftar6/102.txt",
+        "claimed_beyt": 27,
+        "actual_file": "daftar6/102.txt",
+        "actual_line": 28,
+        "actual_couplet_number": 27,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تابش گنج است و پرتوهای زر کاندر این سینه همی جوشد صوَر",
+        "corpus_text": "تابش گنج است و پرتوهای زر\tكاندر این سینه همی جوشد صوَر"
+      },
+      {
+        "id": "daftar6_poem109_beyt033",
+        "claimed_file": "daftar6/109.txt",
+        "claimed_beyt": 33,
+        "actual_file": "daftar6/109.txt",
+        "actual_line": 34,
+        "actual_couplet_number": 33,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نه از طریق ِ گوش، بل از وحی هوش رازها بُد پیش ِ او بی روی پوش",
+        "corpus_text": "نه از طریق ِ گوش، بل از وحی هوش\tرازها بُد پیش ِ او بی روی پوش"
+      },
+      {
+        "id": "daftar6_poem127_beyt031",
+        "claimed_file": "daftar6/127.txt",
+        "claimed_beyt": 31,
+        "actual_file": "daftar6/127.txt",
+        "actual_line": 32,
+        "actual_couplet_number": 31,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "میل سوی خرقه ای داده و ندَم انچنان باشد که من مغبون شدم",
+        "corpus_text": "میل سوی خرقه ای داده و ندَم\tآنچنان باشد كه من مغبون شدم"
+      },
+      {
+        "id": "daftar6_poem136_beyt011",
+        "claimed_file": "daftar6/136.txt",
+        "claimed_beyt": 11,
+        "actual_file": "daftar6/136.txt",
+        "actual_line": 12,
+        "actual_couplet_number": 11,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "هر خموشی کان ملولت میکند نعره های عشق زان سو میزند",
+        "corpus_text": "هر خموشی كان ملولت میكند\tنعره های عشق زآن سو میزند"
+      },
+      {
+        "id": "daftar6_poem137_beyt002",
+        "claimed_file": "daftar6/137.txt",
+        "claimed_beyt": 2,
+        "actual_file": "daftar6/137.txt",
+        "actual_line": 3,
+        "actual_couplet_number": 2,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "شاه دیدش گفت: قاصد، این کی است ؟ که از ان بحر است و این هم ماهی است",
+        "corpus_text": "شاه دیدش گفت: قاصد، این كی است ؟\tكه از آن بحر است و  این هم ماهی است"
+      },
+      {
+        "id": "daftar6_poem137_beyt017",
+        "claimed_file": "daftar6/137.txt",
+        "claimed_beyt": 17,
+        "actual_file": "daftar6/137.txt",
+        "actual_line": 18,
+        "actual_couplet_number": 17,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "گلشنی کز نقل روید یک دم است گلشنی کز عقل روید خرّم است",
+        "corpus_text": "گلشنی كز نقل روید یك دم است\tگلشنی كز عقل روید خرّم است"
+      },
+      {
+        "id": "daftar6_poem18_beyt053",
+        "claimed_file": "daftar6/18.txt",
+        "claimed_beyt": 53,
+        "actual_file": "daftar6/18.txt",
+        "actual_line": 54,
+        "actual_couplet_number": 53,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "\"نیست این و، نیست ان\" هین واگذار انکه ان هست است، ان را پیش ار",
+        "corpus_text": "\"نیست این و، نیست آن\" هین واگذار\tآنكه آن هست است، آن را پیش آر"
+      },
+      {
+        "id": "daftar6_poem1_beyt009",
+        "claimed_file": "daftar6/1.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar6/1.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "راز، جز با راز دان انباز نیست راز اندر گوش ِ مُنکر راز نیست",
+        "corpus_text": "راز، جز با راز دان  انباز نیست\tراز اندر گوش ِ مُنكر  راز نیست"
+      },
+      {
+        "id": "daftar6_poem1_beyt068",
+        "claimed_file": "daftar6/1.txt",
+        "claimed_beyt": 68,
+        "actual_file": "daftar6/1.txt",
+        "actual_line": 69,
+        "actual_couplet_number": 68,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "غالب است و چیر در هر دو جهان شرح این غالب نگنجد در دهان",
+        "corpus_text": "غالب است و چیر در هر دو جهان\tشرح این غالب نگنجد در دهان"
+      },
+      {
+        "id": "daftar6_poem29_beyt001",
+        "claimed_file": "daftar6/29.txt",
+        "claimed_beyt": 1,
+        "actual_file": "daftar6/29.txt",
+        "actual_line": 2,
+        "actual_couplet_number": 1,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "تن فدای خار میکرد ان بلال خواجه اش میزد برای گوشمال",
+        "corpus_text": "تن فدای خار میكرد آن بلال\tخواجه اش میزد برای گوشمال"
+      },
+      {
+        "id": "daftar6_poem37_beyt005",
+        "claimed_file": "daftar6/37.txt",
+        "claimed_beyt": 5,
+        "actual_file": "daftar6/37.txt",
+        "actual_line": 6,
+        "actual_couplet_number": 5,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "نی چنان شیری که کس تیرش زند بل ز بیمش تیغ و پیکان بشکند",
+        "corpus_text": "نی چنان شیری كه كس تیرش زند\tبل ز بیمش تیغ و پیكان بشكند"
+      },
+      {
+        "id": "daftar6_poem48_beyt005",
+        "claimed_file": "daftar6/48.txt",
+        "claimed_beyt": 5,
+        "actual_file": "daftar6/48.txt",
+        "actual_line": 6,
+        "actual_couplet_number": 5,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* وانکه از تو زخم بیند مرگِ خویش فارغ از دوزخ رود تا خلد پیش",
+        "corpus_text": "* وآنکه از تو زخم بیند مرگِ خویش\tفارغ از دوزخ رود تا خلد پیش"
+      },
+      {
+        "id": "daftar6_poem60_beyt009",
+        "claimed_file": "daftar6/60.txt",
+        "claimed_beyt": 9,
+        "actual_file": "daftar6/60.txt",
+        "actual_line": 10,
+        "actual_couplet_number": 9,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* وقت طالب را پریشان کم کند اینه دل را چو جام جم کند",
+        "corpus_text": "* وقت طالب را پریشان کم کند\tآینه دل را چو جام جم کند"
+      },
+      {
+        "id": "daftar6_poem68_beyt014",
+        "claimed_file": "daftar6/68.txt",
+        "claimed_beyt": 14,
+        "actual_file": "daftar6/68.txt",
+        "actual_line": 15,
+        "actual_couplet_number": 14,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "سوی او نی هاتف و نی پیک بود گوش ِ امیدش پُر از لبیک بود",
+        "corpus_text": "سوی او نی هاتف و نی پیك بود\tگوش ِ امیدش پُر از لبیك بود"
+      },
+      {
+        "id": "daftar6_poem68_beyt028",
+        "claimed_file": "daftar6/68.txt",
+        "claimed_beyt": 28,
+        "actual_file": "daftar6/68.txt",
+        "actual_line": 29,
+        "actual_couplet_number": 28,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "دو دهان داریم گویا همچو نی یک دهان پنهانست در لبهای وی",
+        "corpus_text": "دو دهان داریم گویا همچو نی\tیك دهان پنهانست در لبهای وی"
+      },
+      {
+        "id": "daftar6_poem68_beyt029",
+        "claimed_file": "daftar6/68.txt",
+        "claimed_beyt": 29,
+        "actual_file": "daftar6/68.txt",
+        "actual_line": 30,
+        "actual_couplet_number": 29,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "یک دهان نالان شده سوی سما های و هوئی در فکنده در هوا",
+        "corpus_text": "یك دهان نالان شده سوی سما\tهای و هوئی در فكنده در هوا"
+      },
+      {
+        "id": "daftar6_poem68_beyt030",
+        "claimed_file": "daftar6/68.txt",
+        "claimed_beyt": 30,
+        "actual_file": "daftar6/68.txt",
+        "actual_line": 31,
+        "actual_couplet_number": 30,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "لیک داند هر که او را منظر است که فغان این سری هم ز ان سر است",
+        "corpus_text": "لیك داند هر كه او را منظر است\tكه فغان این سری هم ز آن سر است"
+      },
+      {
+        "id": "daftar6_poem68_beyt031",
+        "claimed_file": "daftar6/68.txt",
+        "claimed_beyt": 31,
+        "actual_file": "daftar6/68.txt",
+        "actual_line": 32,
+        "actual_couplet_number": 31,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "دمدمۀ این نای از دمهای اوست های و هوی روح از هیهای اوست",
+        "corpus_text": "دمدمۀ این نای از دمهای اوست\tهای و هوی روح از هیهای اوست"
+      },
+      {
+        "id": "daftar6_poem73_beyt012",
+        "claimed_file": "daftar6/73.txt",
+        "claimed_beyt": 12,
+        "actual_file": "daftar6/73.txt",
+        "actual_line": 13,
+        "actual_couplet_number": 12,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "کان تحمل از هوای نفس نیست ان خیال نفس توست، انجا مایست",
+        "corpus_text": "كآن تحمل از هوای نفس نیست\tآن خیال نفس توست، آنجا مأیست"
+      },
+      {
+        "id": "daftar6_poem79_beyt070",
+        "claimed_file": "daftar6/79.txt",
+        "claimed_beyt": 70,
+        "actual_file": "daftar6/79.txt",
+        "actual_line": 71,
+        "actual_couplet_number": 70,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "و ان بیابان سر به سر در ذیل ِ کوه بر خلایق گشته موسی با شکوه",
+        "corpus_text": "و آن بیابان سر به سر در ذیل ِ كوه\tبر خلایق گشته موسی با شکوه"
+      },
+      {
+        "id": "daftar6_poem85_beyt008",
+        "claimed_file": "daftar6/85.txt",
+        "claimed_beyt": 8,
+        "actual_file": "daftar6/85.txt",
+        "actual_line": 9,
+        "actual_couplet_number": 8,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "دل که دلبر دید کی ماند ترُش ؟ بلبلی ُگل دید کی ماند خمش ؟",
+        "corpus_text": "دل كه دلبر دید  كی ماند ترُش ؟\tبلبلی  ُگل دید  كی ماند خمش ؟"
+      },
+      {
+        "id": "daftar6_poem86_beyt020",
+        "claimed_file": "daftar6/86.txt",
+        "claimed_beyt": 20,
+        "actual_file": "daftar6/86.txt",
+        "actual_line": 21,
+        "actual_couplet_number": 20,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "* جز مگر مردی که پیش از مرگ مُرد رخت هستی را به سوی یار بُرد",
+        "corpus_text": "* جز مگر مردی که پیش از مرگ مُرد\tرخت هستی را به سوی یار بُرد"
+      },
+      {
+        "id": "daftar6_poem93_beyt027",
+        "claimed_file": "daftar6/93.txt",
+        "claimed_beyt": 27,
+        "actual_file": "daftar6/93.txt",
+        "actual_line": 28,
+        "actual_couplet_number": 27,
+        "offset": 0,
+        "method": "exact",
+        "stored_text": "منتظر، بنهاده دیده در هوا از زمین بیگانه، عاشق بر سما",
+        "corpus_text": "منتظر، بنهاده دیده  در هوا\tاز زمین بیگانه، عاشق بر سما"
+      }
+    ]
+  },
+  "daftar6_68_cluster": {
+    "record_count": 5,
+    "records": [
+      {
+        "id": "daftar6_poem68_beyt014",
+        "query_id": "neynameh_beyt012",
+        "similarity": 0.6976111531257629,
+        "text": "سوی او نی هاتف و نی پیک بود گوش ِ امیدش پُر از لبیک بود"
+      },
+      {
+        "id": "daftar6_poem68_beyt028",
+        "query_id": "neynameh_beyt014",
+        "similarity": 0.9883352518081665,
+        "text": "دو دهان داریم گویا همچو نی یک دهان پنهانست در لبهای وی"
+      },
+      {
+        "id": "daftar6_poem68_beyt029",
+        "query_id": "neynameh_beyt015",
+        "similarity": 0.9068705439567566,
+        "text": "یک دهان نالان شده سوی سما های و هوئی در فکنده در هوا"
+      },
+      {
+        "id": "daftar6_poem68_beyt030",
+        "query_id": "neynameh_beyt016",
+        "similarity": 0.8909417390823364,
+        "text": "لیک داند هر که او را منظر است که فغان این سری هم ز ان سر است"
+      },
+      {
+        "id": "daftar6_poem68_beyt031",
+        "query_id": "neynameh_beyt017",
+        "similarity": 0.9789890050888062,
+        "text": "دمدمۀ این نای از دمهای اوست های و هوی روح از هیهای اوست"
+      }
+    ]
+  }
+}
